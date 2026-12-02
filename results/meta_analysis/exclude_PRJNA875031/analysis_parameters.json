@@ -1,0 +1,11 @@
+{
+  "prevalence": 0.5,
+  "min_reference_taxa": 10,
+  "min_n_per_group": 5,
+  "min_studies": 3,
+  "pseudocount": 0.5,
+  "sensitivity_pseudocounts": [0.1, 1],
+  "permutation_exact_limit": 200000,
+  "permutation_B": 9999,
+  "seed": 20261122
+}

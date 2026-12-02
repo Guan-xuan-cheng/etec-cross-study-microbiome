@@ -1,0 +1,5 @@
+study	bioproject	challenge_model	terminal_sampling	amplicon	analysis_read_route	control_candidate_n	ETEC_candidate_n	experimental_unit
+Li 2020	PRJEB36303	ETEC F18; LT/STb/EAST1; 6 mL of approximately 3.5×10^9 CFU/mL on day 7 post-weaning	Days 14–15 post-weaning; mid-colon digesta	515F/806R; V4	Primer-trimmed paired-end; denoise and merge	10	10	Individually housed pig
+Nie 2024	PRJNA875031	ETEC K88; 10 mL of 1×10^9 CFU/mL on days 15 and 17	Day 18; colonic digesta	341F/806R; V3–V4	Deposited forward reads only; no merging	8	8	Original replicate with one terminal piglet per replicate
+Miao 2024	PRJNA1185907	E. coli K88 CVCC224; 10 mL of 1×10^9 CFU/mL on day 22	Day 24; colonic contents	515F/907R; V4–V5	Deposited merged primer-trimmed single amplicons	7	7	Individually caged pig
+Du 2025 (volume 2024)	PRJNA1110050	E. coli F4 (K88ac) CVCC1500; 10 mL of 1×10^8 CFU/mL for three consecutive days	Day 25; colonic digesta	341F/806R; V3–V4	Anchored primer trimming; paired-end denoise and merge	6	5	Management-library key; original animal IDs and pen structure incompletely recovered

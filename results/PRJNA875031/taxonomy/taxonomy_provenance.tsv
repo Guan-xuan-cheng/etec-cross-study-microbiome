@@ -1,0 +1,2 @@
+database	training_file	training_file_md5	source_url	official_distribution	min_bootstrap	try_reverse_complement	dada2_version	timestamp_utc
+SILVA 138.2 DADA2 toGenus	.\reference\silva_nr99_v138.2_toGenus_trainset.fa.gz	41f1d231ce5079b88f4c01742c288ba9	https://www.arb-silva.de/archive/release_138.2/DADA2/1.36.0/SSU	SILVA_archive_2025	50	TRUE	1.36.0	2026-12-01T04:16:54Z

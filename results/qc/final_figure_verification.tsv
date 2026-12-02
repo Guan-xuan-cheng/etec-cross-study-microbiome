@@ -1,0 +1,8 @@
+file	kind	pages_or_width	height_or_estimated	expected	status
+figures\Figure_1_sequence_retention.png	main_png	4126	1560	nonempty valid PNG	pass
+figures\Figure_2_within_study_diversity.png	main_png	5429	2598	nonempty valid PNG	pass
+figures\Figure_3_genus_composition.png	main_png	5726	3493	nonempty valid PNG	pass
+figures\Figure_4_genus_meta_forest.png	main_png	5729	2832	nonempty valid PNG	pass
+results\meta_analysis\primary\forest_all_common_genera.pdf	complete_R_forest_pdf	52	52	one nonempty page per estimable genus; genus titles matched=52	pass
+results\meta_analysis\exclude_PRJNA875031\forest_all_common_genera.pdf	complete_R_forest_pdf	54	54	one nonempty page per estimable genus; genus titles matched=54	pass
+results\meta_analysis\exclude_PRJNA1110050\forest_all_common_genera.pdf	complete_R_forest_pdf	67	67	one nonempty page per estimable genus; genus titles matched=67	pass

@@ -1,0 +1,7 @@
+study_id	read_direction	self_consistency_rounds	convergence_status	visual_fit_review	interpretation	group_effects_inspected
+PRJEB36303	forward	5	converged	Observed error frequencies generally tracked the fitted curves	Routine study-specific model retained	no
+PRJEB36303	reverse	6	converged	Observed error frequencies generally tracked the fitted curves	Routine study-specific model retained	no
+PRJNA875031	forward_only	5	converged	Observed error frequencies generally tracked the fitted curves	Unmerged forward-read model retained; read-route sensitivity required	no
+PRJNA1185907	merged_single_amplicon	7	converged	Several substitution curves were nonmonotonic in the high-quality-score region	Deposited merged-amplicon error structure requires cautious interpretation; no parameter or length filter changed	no
+PRJNA1110050	forward	10	not_converged_at_maximum	Several substitution curves were nonmonotonic in the high-quality-score region	Last-round DADA2 model retained without altering frozen settings; diagnostic caveat and complete-study-exclusion sensitivity required	no
+PRJNA1110050	reverse	7	converged	Several substitution curves were nonmonotonic in the high-quality-score region	Model diagnostic caveat retained; complete-study-exclusion sensitivity required	no

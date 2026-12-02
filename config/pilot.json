@@ -1,0 +1,32 @@
+{
+  "study_id": "PRJNA1110050",
+  "manifest": "metadata/pilot_manifest_qc_available.tsv",
+  "processed_manifest": "metadata/processed_manifest.tsv",
+  "prepared_dir": "trimmed/PRJNA1110050_v1",
+  "output_dir": "results/PRJNA1110050",
+  "read_layout": "paired",
+  "forward_primer": "CCTACGGGNGGCWGCAG",
+  "reverse_primer": "GGACTACHVGGGTATCTAAT",
+  "primer_source": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1494348/full",
+  "primers_reviewed": true,
+  "primer_evidence": "All 11 available libraries contain 242-bp paired reads with zero sampled ID mismatches. In the first 10000 pairs per library, exact IUPAC forward-primer starts were 0.9872-0.9926 and reverse-primer starts were 0.9714-0.9776 (qc/fastq_structure.tsv); anchored paired trimming is therefore required. SRR29048627 was excluded before sequence QC because ENA returned an HTML directory listing rather than R2 FASTQ.",
+  "primer_action": "trim",
+  "truncation_reviewed": true,
+  "trunc_len_f": 225,
+  "trunc_len_r": 220,
+  "min_overlap": 12,
+  "max_ee": [
+    2,
+    2
+  ],
+  "trunc_q": 2,
+  "threads": 2,
+  "minimum_depth": 5000,
+  "expected_amplicon_min": null,
+  "expected_amplicon_max": null,
+  "taxonomy_trainset": "reference/silva_nr99_v138.2_toGenus_trainset.fa.gz",
+  "analysis_note": " Frozen after blinded-to-group numeric QC review of processed reads. R1=225 bp and R2=220 bp preserve terminal quality (mean Phred 33.797 and 31.497, respectively) and retain the maximum defensible paired-read overlap for the primer-trimmed V3-V4 amplicon. minOverlap=12; no forced concatenation or expected-length exclusion; merged lengths will be reviewed. One ETEC library was excluded before sequence QC because its archived R2 was invalid.",
+  "truncation_evidence": "Frozen after blinded-to-group numeric QC review of processed reads. R1=225 bp and R2=220 bp preserve terminal quality (mean Phred 33.797 and 31.497, respectively) and retain the maximum defensible paired-read overlap for the primer-trimmed V3-V4 amplicon. minOverlap=12; no forced concatenation or expected-length exclusion; merged lengths will be reviewed. One ETEC library was excluded before sequence QC because its archived R2 was invalid.",
+  "terminal_qc_decision_id": "D014",
+  "terminal_qc_parameters": "results/qc/terminal_qc_parameters.json"
+}

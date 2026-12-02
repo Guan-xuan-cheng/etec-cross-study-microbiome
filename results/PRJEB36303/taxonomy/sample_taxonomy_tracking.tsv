@@ -1,0 +1,21 @@
+sample_id	study_id	group	total_nonchim_reads	total_bacterial_reads	assigned_genus_reads	bacterial_unassigned_genus_reads	excluded_non_target_reads	genus_assignment_fraction_of_bacterial	minimum_depth	depth_basis	depth_flag	zero_assigned_genus_reads
+ERR3834257	PRJEB36303	control	36059	24329	19242	5087	11730	0.79090796991245		total_bacterial_reads	not_configured	FALSE
+ERR3834258	PRJEB36303	control	39836	38159	35296	2863	1677	0.924971828402212		total_bacterial_reads	not_configured	FALSE
+ERR3834265	PRJEB36303	control	86516	83910	68719	15191	2606	0.818960791324038		total_bacterial_reads	not_configured	FALSE
+ERR3834268	PRJEB36303	ETEC	47923	41278	37423	3855	6645	0.906608847327874		total_bacterial_reads	not_configured	FALSE
+ERR3834269	PRJEB36303	ETEC	27583	27583	25052	2531	0	0.90824058296777		total_bacterial_reads	not_configured	FALSE
+ERR3834270	PRJEB36303	ETEC	31334	31317	29906	1411	17	0.954944598780215		total_bacterial_reads	not_configured	FALSE
+ERR3834273	PRJEB36303	ETEC	28517	24484	20767	3717	4033	0.848186570821761		total_bacterial_reads	not_configured	FALSE
+ERR3834260	PRJEB36303	control	32713	31314	28795	2519	1399	0.919556747780545		total_bacterial_reads	not_configured	FALSE
+ERR3834264	PRJEB36303	control	64084	63180	51193	11987	904	0.810272238050016		total_bacterial_reads	not_configured	FALSE
+ERR3834259	PRJEB36303	control	34788	32611	28064	4547	2177	0.860568519824599		total_bacterial_reads	not_configured	FALSE
+ERR3834262	PRJEB36303	control	59815	59629	56755	2874	186	0.95180197554881		total_bacterial_reads	not_configured	FALSE
+ERR3834271	PRJEB36303	ETEC	27346	26983	25611	1372	363	0.949153170514769		total_bacterial_reads	not_configured	FALSE
+ERR3834261	PRJEB36303	control	44638	44440	41008	3432	198	0.922772277227723		total_bacterial_reads	not_configured	FALSE
+ERR3834263	PRJEB36303	control	41066	36038	34158	1880	5028	0.94783284311005		total_bacterial_reads	not_configured	FALSE
+ERR3834266	PRJEB36303	control	60806	57061	52645	4416	3745	0.922609137589597		total_bacterial_reads	not_configured	FALSE
+ERR3834274	PRJEB36303	ETEC	44735	33564	23355	10209	11171	0.695834823024669		total_bacterial_reads	not_configured	FALSE
+ERR3834276	PRJEB36303	ETEC	37673	37630	27645	9985	43	0.734653202232261		total_bacterial_reads	not_configured	FALSE
+ERR3834267	PRJEB36303	ETEC	40701	39018	29194	9824	1683	0.748218770823722		total_bacterial_reads	not_configured	FALSE
+ERR3834272	PRJEB36303	ETEC	30537	30132	23586	6546	405	0.782755874153724		total_bacterial_reads	not_configured	FALSE
+ERR3834275	PRJEB36303	ETEC	38738	28744	20035	8709	9994	0.69701502922349		total_bacterial_reads	not_configured	FALSE

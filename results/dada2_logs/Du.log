@@ -1,0 +1,96 @@
+[1] TRUE
+Filtering 11 samples from PRJNA1110050. No group-specific parameter settings are used.
+Multithreading has been DISABLED, as forking is not supported on .Platform$OS.type 'windows'
+Read in 123246 paired-sequences, output 104398 (84.7%) filtered paired-sequences.
+Read in 133432 paired-sequences, output 112904 (84.6%) filtered paired-sequences.
+Read in 123913 paired-sequences, output 104594 (84.4%) filtered paired-sequences.
+Read in 136677 paired-sequences, output 115933 (84.8%) filtered paired-sequences.
+Read in 122047 paired-sequences, output 103316 (84.7%) filtered paired-sequences.
+Read in 137297 paired-sequences, output 117689 (85.7%) filtered paired-sequences.
+Read in 128729 paired-sequences, output 109897 (85.4%) filtered paired-sequences.
+Read in 130237 paired-sequences, output 111656 (85.7%) filtered paired-sequences.
+Read in 129408 paired-sequences, output 111179 (85.9%) filtered paired-sequences.
+Read in 129172 paired-sequences, output 110637 (85.7%) filtered paired-sequences.
+Read in 129763 paired-sequences, output 112443 (86.7%) filtered paired-sequences.
+100206675 total bases in 445363 reads from 4 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 ....
+   selfConsist step 2
+   selfConsist step 3
+   selfConsist step 4
+   selfConsist step 5
+   selfConsist step 6
+   selfConsist step 7
+   selfConsist step 8
+   selfConsist step 9
+   selfConsist step 10
+Self-consistency loop terminated before convergence.
+119234060 total bases in 541973 reads from 5 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 .....
+   selfConsist step 2
+   selfConsist step 3
+   selfConsist step 4
+   selfConsist step 5
+   selfConsist step 6
+   selfConsist step 7
+Convergence after  7  rounds.
+Warning in scale_y_log10() :
+  log-10 transformation introduced infinite values.
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning in scale_y_log10() :
+  log-10 transformation introduced infinite values.
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning in scale_y_log10() :
+  log-10 transformation introduced infinite values.
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning in scale_y_log10() :
+  log-10 transformation introduced infinite values.
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Sample 1 - 104398 reads in 43307 unique sequences.
+Sample 2 - 112904 reads in 49834 unique sequences.
+Sample 3 - 104594 reads in 41194 unique sequences.
+Sample 4 - 115933 reads in 51533 unique sequences.
+Sample 5 - 103316 reads in 40119 unique sequences.
+Sample 6 - 117689 reads in 55702 unique sequences.
+Sample 7 - 109897 reads in 41040 unique sequences.
+Sample 8 - 111656 reads in 46417 unique sequences.
+Sample 9 - 111179 reads in 36657 unique sequences.
+Sample 10 - 110637 reads in 48986 unique sequences.
+Sample 11 - 112443 reads in 33789 unique sequences.
+Sample 1 - 104398 reads in 37479 unique sequences.
+Sample 2 - 112904 reads in 43568 unique sequences.
+Sample 3 - 104594 reads in 36480 unique sequences.
+Sample 4 - 115933 reads in 44199 unique sequences.
+Sample 5 - 103316 reads in 36153 unique sequences.
+Sample 6 - 117689 reads in 47231 unique sequences.
+Sample 7 - 109897 reads in 37362 unique sequences.
+Sample 8 - 111656 reads in 40136 unique sequences.
+Sample 9 - 111179 reads in 34548 unique sequences.
+Sample 10 - 110637 reads in 43015 unique sequences.
+Sample 11 - 112443 reads in 31746 unique sequences.
+73050 paired-reads (in 11228 unique pairings) successfully merged out of 95917 (in 26670 pairings) input.
+74703 paired-reads (in 12040 unique pairings) successfully merged out of 102798 (in 31546 pairings) input.
+75941 paired-reads (in 10039 unique pairings) successfully merged out of 96819 (in 24015 pairings) input.
+77214 paired-reads (in 12369 unique pairings) successfully merged out of 105791 (in 31532 pairings) input.
+74450 paired-reads (in 11571 unique pairings) successfully merged out of 95231 (in 25506 pairings) input.
+74733 paired-reads (in 12437 unique pairings) successfully merged out of 106342 (in 33999 pairings) input.
+80241 paired-reads (in 9943 unique pairings) successfully merged out of 102206 (in 24369 pairings) input.
+79770 paired-reads (in 13230 unique pairings) successfully merged out of 103384 (in 28942 pairings) input.
+84825 paired-reads (in 10333 unique pairings) successfully merged out of 103665 (in 23071 pairings) input.
+73269 paired-reads (in 11831 unique pairings) successfully merged out of 100430 (in 30915 pairings) input.
+89965 paired-reads (in 9214 unique pairings) successfully merged out of 106037 (in 19630 pairings) input.
+Identified 91199 bimeras out of 97710 input sequences.
+DADA2 output written to: ./results/PRJNA1110050/dada2

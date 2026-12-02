@@ -1,0 +1,53 @@
+genus_id	effect_ln_ratio_primary	effect_ln_ratio_sensitivity	direction_concordant
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Atopobiaceae|Genus=Tractidigestivibacter	-0.805505826521584	-0.951911341262445	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Holdemanella	-0.192247920195185	-0.216690758081123	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Dorea	-0.390477228307476	-0.44207921252568	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Segatella	-0.971121368780869	-1.07579161819906	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Gemmiger	0.351688968854149	0.340552809844322	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Acidaminococcales|Family=Acidaminococcaceae|Genus=Phascolarctobacterium	0.204246505966175	0.152000991264457	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Clostridiales|Family=Clostridiaceae|Genus=Clostridium	1.01000323592248	1.17232371616001	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Blautia	-0.359750201700737	-0.504537285182079	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Frisingicoccus	1.08442179600587	1.31058023001853	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Colidextribacter	-0.43369555552968	-0.403232469180114	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillospira	-0.225217318506017	-0.230441088894667	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Ruminococcus	-0.612988525285164	-0.525161142667867	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Leyella	-0.57730012844965	-0.478660248474198	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae NK3B31 group	-0.421722331107454	-0.718311340187716	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-003	-0.299142003150124	-0.335431250089575	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=dgA-11 gut group	1.3732515722599	1.05632022805767	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=HT002	-0.991201239943897	-1.36233231576392	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae NK4A136 group	0.688247377558348	0.575436503882778	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Lactobacillus	-0.572734574134839	-0.831178341502388	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Mediterraneibacter	-0.489151046559108	0.0573964144794034	False
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-005	0.331129437723599	0.188074372547217	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=[Eubacterium] siraeum group	0.385958485895929	0.453366116369689	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Acutalibacter	-0.385151995648993	-0.367672592155993	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Enterobacteriaceae|Genus=Escherichia-Shigella	1.21200095488169	1.36916514360663	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae UCG-010	0.345266795220022	0.574809684118622	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Negativibacillus	0.231744436381431	0.157518384333996	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Bacteroidaceae|Genus=Bacteroides	0.594484952586463	0.683291978439643	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Coriobacteriaceae|Genus=Collinsella	-0.178154221536104	0.129779622910657	False
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Solobacterium	0.478852273135048	0.554398128321493	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Limosilactobacillus	-0.226804821353752	-0.432323146368698	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Streptococcaceae|Genus=Streptococcus	0.128053892121543	0.26129429335777	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Christensenellales|Family=Christensenellaceae|Genus=Christensenellaceae R-7 group	0.0721409580948773	0.081135823437937	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Anaerobutyricum	-0.0836029252844371	-0.310655365467165	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Coprococcus	-0.0498860005418247	-0.113296810976098	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Marvinbryantia	-0.643447858860846	-0.545049299222456	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Monoglobales|Family=Monoglobaceae|Genus=Monoglobus	0.0431109336658596	-0.0261199291156529	False
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Intestinimonas	-0.155092416643985	-0.0786956082753349	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=NK4A214 group	0.137840045000549	0.0240196772794499	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillibacter	0.0985866069745484	-0.132546243623698	False
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-002	-0.0308439139684957	-0.0934782672591176	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Candidatus Soleaferrea	-0.211520650720484	-0.146364452088547	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Faecalibacterium	-0.137211296746825	-0.218113871374249	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=Family XIII AD3011 group	0.100739098669456	-0.0328806865951862	False
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-001	0.179035972832692	0.131547141608623	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Xylanibacter	0.194888454245254	-0.2558944714213	False
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=Rikenellaceae RC9 gut group	-0.166550911775605	-0.331866013533346	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Tannerellaceae|Genus=Parabacteroides	0.170338805818398	0.400835262381389	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Ligilactobacillus	-0.0512751863096469	-0.556551441470648	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Butyricicoccaceae|Genus=UCG-008	-0.0485025069041939	-0.157566744819366	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Fournierella	-0.0707074952922326	-0.301922140237657	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Campylobacterota|Class=Campylobacteria|Order=Campylobacterales|Family=Helicobacteraceae|Genus=Helicobacter	0.111329911979748	0.743775712681645	True
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Shuttleworthia	0.0496283656265442	0.137913309737336	True

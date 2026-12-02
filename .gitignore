@@ -1,0 +1,25 @@
+# Raw and processed sequence files are retrieved from ENA.
+raw_data/
+trimmed/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Large local reference and binary intermediate files.
+reference/
+references/
+*.rds
+*.RData
+
+# Reproduction outputs should not overwrite the archived realized results.
+results/meta_analysis/reproduced*/
+
+# Local environments, caches and office temporary files.
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+~$*
+.DS_Store
+Thumbs.db

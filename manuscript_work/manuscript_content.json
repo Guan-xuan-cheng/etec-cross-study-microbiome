@@ -1,0 +1,1254 @@
+{
+  "title": "Cross-study reproducibility and heterogeneity of colonic microbial alterations in ETEC-challenged weaned piglets",
+  "runningTitle": "Cross-study colonic microbiome responses to ETEC",
+  "blocks": [
+    {
+      "type": "title",
+      "text": "Cross-study reproducibility and heterogeneity of colonic microbial alterations in ETEC-challenged weaned piglets"
+    },
+    {
+      "type": "meta",
+      "text": "Running title: Cross-study colonic microbiome responses to ETEC",
+      "align": "center"
+    },
+    {
+      "type": "meta",
+      "text": "Original Research — secondary analysis of public sequencing data",
+      "align": "center"
+    },
+    {
+      "type": "meta",
+      "text": "Authors and affiliations: [To be completed by the authors before submission.]",
+      "align": "center"
+    },
+    {
+      "type": "meta",
+      "text": "Corresponding author: [To be completed by the authors before submission.]",
+      "align": "center"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Abstract"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Background:** Enterotoxigenic *Escherichia coli* (ETEC) challenge is widely used to study post-weaning enteric disease, but the reproducibility of associated colonic microbial alterations across independent experiments remains uncertain. We assessed cross-study consistency and heterogeneity without pooling sequence variants across technically different amplicons."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Methods:** Four public ETEC-challenge experiments in weaned piglets (PRJEB36303, PRJNA875031, PRJNA1185907 and PRJNA1110050) were reprocessed using study-specific DADA2 workflows and a common SILVA 138.2 reference. After group-blind terminal sequence QC, 61 terminal colonic libraries (31 control and 30 ETEC) were eligible. Genus tables were joined by identical complete-lineage identifiers. A common reference set was defined by at least 50% within-study prevalence, and within-study ETEC-minus-control centred log-ratio (CLR) mean differences were synthesized using restricted maximum likelihood with Hartung–Knapp–Sidik–Jonkman inference. Benjamini–Hochberg adjustment was primary. Alternative pseudocounts, modified-Hartung inference, leave-one-study-out analyses, and separate analyses excluding the forward-read-only study or the study with incompletely recovered animal/pen metadata were performed."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Results:** Fifty-two common-reference genera were estimable across all four studies. None passed BH adjustment (minimum q = 0.4758), Benjamini–Yekutieli adjustment or modified-Hartung inference. *Dorea*, *Holdemanella*, *Tractidigestivibacter* and *Segatella* had negative pooled CLR effects in all four studies and nominal HKSJ P < 0.05, but all four had BH q = 0.4758. Across the 52 genera, 14 had I² > 50% and only seven showed the same effect direction in every study. *Escherichia-Shigella* showed substantial heterogeneity (I² = 77.6%) and no supported pooled difference (BH q = 0.7635). Excluding Nie and rebuilding the reference set produced two BH-significant genera at the primary pseudocount, but neither remained significant with alternative pseudocounts, BY adjustment or modified-Hartung inference. No genus passed BH adjustment after excluding Du. Effect estimates were highly correlated across pseudocount sensitivity analyses (Spearman ρ = 0.9918–0.9970), but were less strongly correlated after study exclusion and reference reconstruction (ρ = 0.8938–0.8992)."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Conclusions:** This exploratory synthesis found no multiplicity-supported, cross-study universal genus-level response to ETEC challenge. Nominally consistent negative CLR signals warrant further testing, but they do not establish absolute depletion, causal mechanisms or diagnostic biomarkers. Standardized experimental-unit reporting, complete raw-read archiving and adequately replicated independent challenge studies are needed to improve reproducibility."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Keywords:** enterotoxigenic *Escherichia coli*; weaned piglet; colonic microbiota; 16S rRNA gene; centred log-ratio; meta-analysis; reproducibility"
+    },
+    {
+      "type": "pagebreak"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Introduction"
+    },
+    {
+      "type": "paragraph",
+      "text": "Enterotoxigenic *Escherichia coli* (ETEC) is an important cause of post-weaning enteric disease in pigs. Its fimbriae and enterotoxins promote intestinal colonization and secretory dysfunction, while the resulting clinical phenotype is also shaped by host susceptibility, diet and the resident microbial community (Luppi, 2017; Luise et al., 2019). The colon is particularly relevant to this interaction because it contains a dense microbial ecosystem involved in carbohydrate fermentation, metabolite production and competitive exclusion. Controlled ETEC-challenge experiments therefore frequently include colonic 16S rRNA gene profiling alongside growth, intestinal-barrier and inflammatory measurements."
+    },
+    {
+      "type": "paragraph",
+      "text": "Individual experiments have linked ETEC challenge to alterations in colonic microbial composition, but their designs are not directly interchangeable. For example, Li et al. (2020) evaluated an F18 challenge in a dietary-fibre experiment, Nie et al. (2024) and Du et al. (2025) evaluated K88/F4-related challenges in berberine experiments, and Miao et al. (2024) studied a K88 challenge in a probiotic–inulin experiment. The studies differed in challenge strain and dose, sampling day, housing, amplicon region, sequencing platform and read processing. Pooling their reads or comparing their published significance lists would confound treatment effects with these technical and design differences. In addition, sequencing libraries are not automatically equivalent to independent animals, and incompletely archived sample mappings can create pseudoreplication if run accessions or shared BioSample identifiers are interpreted without checking the original report."
+    },
+    {
+      "type": "paragraph",
+      "text": "A defensible cross-study analysis should therefore estimate the ETEC-versus-control contrast within each independent experiment before quantitative synthesis. Amplicon sequence variants (ASVs) must be inferred separately because non-identical amplicon intervals and run-specific error profiles preclude direct cross-study ASV matching. At the genus level, a common taxonomic reference can support cautious comparison, but sequencing counts remain compositional rather than absolute bacterial loads (Gloor et al., 2017). Centred log-ratio (CLR) transformation provides a useful framework when its reference set and pseudocount are stated explicitly (Aitchison, 1986). Random-effects meta-analysis can then quantify both a pooled relative effect and the extent to which its direction and magnitude vary among experiments; however, inference based on only a few studies requires small-sample methods and sensitivity analyses (IntHout et al., 2014; Röver et al., 2015)."
+    },
+    {
+      "type": "paragraph",
+      "text": "The objective of this study was to assess the cross-study reproducibility and heterogeneity of colonic bacterial alterations following ETEC challenge in weaned piglets. We reprocessed raw or deposited processed reads from four independent experiments using study-specific DADA2 workflows and a common SILVA reference, reconstructed terminal sample mappings from the original reports and public archives, and synthesized within-study CLR mean differences at the genus level. We prespecified analyses addressing alternative pseudocounts, omission of individual studies, and separate reconstruction of reference sets after excluding the study restricted to forward reads and the study with incompletely recovered animal/pen metadata. The analysis was designed to evaluate reproducibility rather than to identify universal absolute-abundance changes, infer causal microbial mechanisms, or validate a diagnostic biomarker."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Materials and methods"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Study identification and eligibility"
+    },
+    {
+      "type": "paragraph",
+      "text": "We searched the public sequencing archives associated with controlled ETEC-challenge experiments in weaned piglets and evaluated the original articles together with their BioProject, BioSample and run records. Eligible comparisons required terminal colonic digesta or contents from a basal-diet control group and an ETEC-challenged group, an identifiable experimental-unit mapping, and sequence files of sufficient integrity for reprocessing. Dietary fibre, enzyme, berberine, probiotic and inulin intervention arms were excluded from the primary contrast. One candidate project (PRJNA885119) was excluded because its 42 colonic libraries could not be assigned unambiguously to the reported control, challenge and dietary-treatment groups."
+    },
+    {
+      "type": "paragraph",
+      "text": "Four independent experiments met the eligibility criteria: Li et al. (2020; PRJEB36303), Nie et al. (2024; PRJNA875031), Miao et al. (2024; PRJNA1185907) and Du et al. (2025, online publication in volume 2024; PRJNA1110050). The respective challenge models were F18 ETEC, K88 ETEC, K88 CVCC224 and F4/K88ac CVCC1500. Candidate terminal sample sizes were 10 control and 10 ETEC libraries for Li, 8 and 8 for Nie, 7 and 7 for Miao, and 6 and 5 for Du. The sixth Du ETEC library (SRR29048627) was excluded before sequence QC because its declared reverse-read download repeatedly returned an HTML directory page rather than FASTQ content; its forward reads were not substituted as a single-end library."
+    },
+    {
+      "type": "paragraph",
+      "text": "For Li, the article identified individually housed pigs as experimental units. For Nie, each reported replicate was the experimental unit and one piglet per replicate was terminally sampled; the CO.CT and CO.ETEC numbers were therefore treated as replicate keys rather than inferred animal numbers. For Miao, the article reported individual cages and seven terminal samples per group. For Du, distinct management-number libraries were used as analysis keys, consistent with the reported six animals per treatment, but all runs shared one BioSample and original animal identifiers and pen-level allocation could not be fully reconstructed. Du was consequently included conditionally, with a dedicated exclusion sensitivity analysis. No repeated runs were treated as additional animals."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Sequence retrieval and integrity checks"
+    },
+    {
+      "type": "paragraph",
+      "text": "FASTQ files were obtained from the European Nucleotide Archive using the archived run accessions. Download integrity was assessed using archive checksums, gzip integrity tests and file-size/format checks. All 20 Li run records underwent complete paired-record identifier validation. The other studies were processed according to the files actually deposited rather than the nominal archive layout. Nie provided only one forward-read FASTQ per run; inspection of headers, record numbering and read lengths did not support interleaved mates, so no reverse reads were fabricated or merged. Miao provided already merged, primer-trimmed single-amplicon reads. Du and Li provided genuine paired-end reads."
+    },
+    {
+      "type": "paragraph",
+      "text": "Primer evidence was evaluated by matching the reported primer sequences, including IUPAC ambiguity codes, to read starts and, where relevant, reverse-complement sequences to read ends. Li reads were already primer-trimmed. Du reads retained the 341F/806R primer sequences and were trimmed using anchored paired Cutadapt 5.2 processing (Martin, 2011), followed by complete pair validation and checksum verification. Nie and Miao reads were consistent with primer-trimmed deposits and received no additional trimming."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Study-specific denoising"
+    },
+    {
+      "type": "paragraph",
+      "text": "ASVs were inferred independently within each experiment in R 4.5.2 using DADA2 1.36.0 (Callahan et al., 2016), with study-specific error models, no cross-study ASV matching, and a fixed random seed (20261122). Filtering used `maxN = 0`, `truncQ = 2` and `rm.phix = TRUE`. Forward and reverse reads in Li were truncated to 240 and 200 bp, respectively, with `maxEE = c(2,2)`; paired reads were merged using a minimum overlap of 12 bp and zero permitted mismatches. Du reads were truncated to 225 and 220 bp with the same expected-error and merging rules. Nie forward reads were truncated to 230 bp with `maxEE = 2` and were analysed without paired-end merging. Miao merged amplicons were not length-truncated (`truncLen = 0`) because their quality remained high across the observed lengths and biologically valid amplicon lengths varied; filtering used `maxEE = 2`. No amplicon-length exclusion range was imposed, and paired reads were never joined by simple concatenation."
+    },
+    {
+      "type": "paragraph",
+      "text": "For every study, reads were filtered, error rates were learned separately for each available read direction, samples were denoised without pooling, genuine paired reads were merged where available, and consensus chimeras were removed. Quality profiles were generated from up to the first 10,000 reads per library and direction, matching the numeric parameter review. Error-model fits, merged and nonchimeric sequence-length distributions, and per-sample retention were reviewed. Truncation choices were frozen after numeric quality review and before treatment-effect estimation."
+    },
+    {
+      "type": "paragraph",
+      "text": "Error-model convergence and fit were reviewed without inspecting treatment effects. The Li forward and reverse models converged after 5 and 6 self-consistency rounds, respectively; the Nie forward-only model converged after 5 rounds; and the Miao merged-amplicon model converged after 7 rounds. The Du reverse model converged after 7 rounds, whereas its forward model reached the maximum of 10 rounds without self-consistency convergence. Several substitution curves in the Miao and Du models were nonmonotonic in the high-quality-score region. The last-round Du forward model was retained without changing the frozen processing settings, this diagnostic caveat was carried forward explicitly, and complete exclusion of Du was required as a sensitivity analysis."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Taxonomic assignment and terminal sequence QC"
+    },
+    {
+      "type": "paragraph",
+      "text": "Nonchimeric ASVs were classified against the same SILVA 138.2 DADA2 toGenus training set in all four studies (Quast et al., 2013), using `assignTaxonomy` with `minBoot = 50`, reverse-complement matching enabled and the complete Kingdom-to-Genus lineage retained. The reference file was obtained from the official SILVA archive and verified by MD5 checksum (`41f1d231ce5079b88f4c01742c288ba9`). ASVs classified as Bacteria but lacking a usable genus label were retained in audit tables but were not collapsed into an artificial genus. Explicit nonbacterial and organellar assignments were excluded from bacterial analyses. Genus identifiers included the complete assigned lineage and database version to avoid merging unrelated taxa that shared an ambiguous terminal label. The *Tractidigestivibacter* label reflects the reclassification of *Olsenella scatoligenes* proposed by Zgheib et al. (2021)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Terminal QC was based on technical sequence and annotation characteristics rather than treatment labels or subsequent significance. Following group-blind review of all 61 candidate libraries, thresholds were frozen before treatment-effect estimation at nonchimeric depth > 0, bacterial depth ≥ 5,000 reads, genus-assigned depth ≥ 1,000 reads and bacterial fraction of nonchimeric reads ≥ 0.50. All 61 candidates passed these criteria and entered the comparative analyses; the complete per-library audit and frozen decision record accompany the results. No count rarefaction was used (McMurdie and Holmes, 2014)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Community summaries"
+    },
+    {
+      "type": "paragraph",
+      "text": "Observed bacterial ASVs, Shannon diversity, inverse Simpson diversity and Pielou evenness were calculated without rarefaction from bacterial ASV counts and reported descriptively within each experiment. Because these indices depend on sequencing depth and the available read interval, no cross-study alpha-diversity ranking or unrestricted treatment-label permutation was performed. Genus-level Bray–Curtis distances and principal coordinates analysis were likewise calculated separately within each study and used for visualization rather than cross-amplicon ordination. Stacked composition plots used total retained bacterial reads as the denominator; unassigned bacterial reads remained visible rather than being silently renormalized away."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Compositional treatment effects and meta-analysis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Genus tables were joined conservatively on identical complete-lineage SILVA identifiers. Missing genus rows were not imputed as zero across studies. The common CLR reference set comprised genera detected in at least 50% of QC-approved samples within every included study, with at least 10 reference genera required. Each study also required at least five eligible units per group and each meta-analysis required at least three independent experiments."
+    },
+    {
+      "type": "paragraph",
+      "text": "For sample *j* and reference genus *g*, the CLR value was defined as"
+    },
+    {
+      "type": "paragraph",
+      "text": "`CLR_gj = ln(x_gj + a) − (1/G) Σ_h ln(x_hj + a)`,"
+    },
+    {
+      "type": "paragraph",
+      "text": "where *x* is the unrarefied count, *G* is the number of common reference genera, and the primary pseudocount was *a* = 0.5. The within-study effect was the mean CLR difference (ETEC minus control), with its standard error calculated from group-specific sample variances: `SE² = s²_ETEC/n_ETEC + s²_control/n_control`. Thus, positive values indicate a higher abundance relative to the common-reference geometric mean, not an increase in absolute bacterial load (Aitchison, 1986; Gloor et al., 2017)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Study effects were synthesized using random-effects restricted maximum likelihood with Hartung–Knapp–Sidik–Jonkman (HKSJ) inference in metafor version 5.2-1 (Viechtbauer, 2010; IntHout et al., 2014). Between-study heterogeneity was summarized using τ², I² and Cochran’s Q. Benjamini–Hochberg adjustment across all estimable common genera was primary; Benjamini–Yekutieli adjustment and the modified-Hartung (`adhoc`) procedure were sensitivity analyses (Röver et al., 2015). A genus-level meta-analysis was considered estimable only when at least three studies had finite nonzero-effect variance and at least two nonzero observations in each treatment group. Statistical significance was defined as BH-adjusted *q* < 0.05; effect estimates and confidence intervals were retained regardless of significance. Unrestricted permutation was not used because pen and randomization-block structures were incompletely recovered."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sensitivity analyses repeated the synthesis with pseudocounts of 0.1 and 1.0 and omitted each study in turn while holding the primary reference set fixed for stability diagnostics. In two additional analyses, Nie or Du was excluded and the shared reference set was rebuilt from the remaining three studies before repeating the complete workflow. These analyses respectively addressed the forward-read-only archive structure and the incompletely recovered animal/pen metadata. All numerical study effects and standard errors were independently recomputed from the raw genus-count tables in Python for verification."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Reproducibility and reporting"
+    },
+    {
+      "type": "paragraph",
+      "text": "Study manifests, exclusion reasons, configuration files, read-tracking tables, taxonomy provenance, statistical parameters and software-session information were saved alongside the results. Data were analysed at the terminal-library level, and no animal-level microbiome–barrier correlations were fitted because verified paired host measurements were unavailable. Analyses are cross-study exploratory syntheses, not external validation of a diagnostic biomarker or proof of microbial mediation."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Results"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Study selection and eligible experimental units"
+    },
+    {
+      "type": "paragraph",
+      "text": "Four independent public experiments satisfied the eligibility and sequence-integrity requirements: Li 2020 (PRJEB36303), Nie 2024 (PRJNA875031), Miao 2024 (PRJNA1185907) and Du 2025, volume 2024 (PRJNA1110050). PRJNA885119 was excluded because treatment assignments for its 42 colonic libraries could not be reconstructed unambiguously. One Du ETEC run (SRR29048627) was excluded before sequence QC because its declared reverse-read file was an HTML directory page rather than FASTQ content; its forward reads were not substituted as a single-end library."
+    },
+    {
+      "type": "paragraph",
+      "text": "The final analysis contained 61 eligible terminal colonic libraries: 10 control and 10 ETEC libraries from Li, 8 and 8 from Nie, 7 and 7 from Miao, and 6 and 5 from Du, respectively. Thus, 31 control and 30 ETEC libraries were analysed. Li and Miao reported individual housing, and Nie libraries mapped to original replicate keys with one terminal pig per replicate. Du management numbers served as conditional analysis keys because original animal identifiers and pen allocation were not fully archived. No repeated sequencing run was treated as an additional experimental unit. Study designs, challenge models and unit evidence are summarized in Table 1."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Study-specific denoising, annotation and terminal sequence QC"
+    },
+    {
+      "type": "paragraph",
+      "text": "All libraries were reprocessed from their deposited sequence files using the frozen study-specific workflows. Li yielded 1,383 nonchimeric ASVs from 20 libraries, including 1,372 bacterial ASVs, 897 genus-assigned ASVs and 191 complete-lineage genus rows. Nie yielded 2,350 nonchimeric ASVs from 16 forward-read-only libraries, including 2,336 bacterial ASVs, 1,306 genus-assigned ASVs and 234 genus rows. Miao yielded 2,711 nonchimeric ASVs from 14 deposited merged-amplicon libraries, including 2,674 bacterial ASVs, 1,621 genus-assigned ASVs and 296 genus rows. Du yielded 6,511 nonchimeric ASVs from 11 paired-end libraries, including 6,496 bacterial ASVs, 3,133 genus-assigned ASVs and 268 genus rows (Table 2)."
+    },
+    {
+      "type": "paragraph",
+      "text": "ASV lengths reflected the deposited read routes and amplicon intervals: 252–255 bp in Li, 230 bp in Nie, 201–431 bp in Miao and 228–431 bp in Du. No post hoc amplicon-length exclusion was applied. Median nonchimeric fractions of processed input were 75.84% in Li, 71.98% in Nie, 92.77% in Miao and 28.27% in Du; the corresponding minima were 71.39%, 34.60%, 90.50% and 24.13% (Figure 1). Du had particularly high ASV-level chimera attrition: 91,199 of 97,710 merged input ASVs were identified as bimeras. Its per-library nonchimeric depth nevertheless remained 32,562–50,489 read pairs. This attrition and the nonconverged Du forward error model were retained as explicit diagnostic limitations rather than addressed by changing frozen parameters."
+    },
+    {
+      "type": "paragraph",
+      "text": "Before treatment effects were estimated, terminal QC thresholds were frozen at nonchimeric depth > 0, bacterial depth ≥ 5,000, genus-assigned depth ≥ 1,000 and bacterial fraction of nonchimeric reads ≥ 0.50. All 61 candidate libraries passed. Across studies, minimum bacterial depth was 24,329 reads, minimum genus-assigned depth was 19,242 reads and the minimum bacterial fraction was 0.6747. Study-specific minima are provided in the per-library QC audit; no library was excluded at terminal QC."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Within-study community summaries"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unrarefied bacterial diversity summaries did not show a single descriptive direction across experiments. Median Shannon values in control versus ETEC groups were 3.576 versus 3.725 in Li, 4.858 versus 5.106 in Nie, 4.720 versus 4.345 in Miao and 4.777 versus 4.322 in Du. These values describe the available read intervals and sequencing depths and were not subjected to a cross-study significance test. Within-study Bray–Curtis principal coordinates plots similarly showed overlapping group clouds with study-specific dispersion rather than a common ordination pattern (Figure 2)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Genus composition was dominated by different taxa and different fractions of genus-unassigned bacterial reads among studies (Figure 3). For example, the plots displayed substantial *Lactobacillus*, *Phascolarctobacterium*, *Megasphaera*, *Segatella*, *Clostridium* and *Escherichia-Shigella* fractions in at least some libraries, but panel-to-panel magnitudes were not interpreted as biological study effects because amplicon intervals and read routes differed. Unassigned bacterial reads remained visible instead of being removed from the denominator."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Common-reference genera and primary CLR meta-analysis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Joining identical complete-lineage genus identifiers without imputing absent rows produced 115 shared genera before prevalence filtering. Fifty-two were detected in at least 50% of eligible samples within every study and therefore constituted the primary CLR reference set. All 52 had an estimable four-study random-effects meta-analysis, giving 208 independently verified within-study effect estimates. No genus met the primary BH q < 0.05 criterion; the minimum BH q was 0.4758. No genus was supported by BY adjustment or modified-Hartung inference (Table 3)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Four genera had nominal HKSJ P < 0.05 and negative pooled effects with the same direction in all four experiments: *Dorea* (effect = −0.390, 95% CI −0.606 to −0.175; P = 0.0103), *Holdemanella* (−0.192, −0.346 to −0.038; P = 0.0286), *Tractidigestivibacter* (−0.806, −1.487 to −0.124; P = 0.0328) and *Segatella* (−0.971, −1.828 to −0.114; P = 0.0366). Each had BH q = 0.4758, BY q = 1, τ² = 0 and I² = 0%, and none had modified-Hartung P < 0.05. They therefore represent nominally consistent relative signals, not multiplicity-supported positive findings. Figure 4 shows these four genera and the next four genera according to the prespecified BH display rule; the supplementary forest file contains all 52 estimable genera."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Directional consistency and between-study heterogeneity"
+    },
+    {
+      "type": "paragraph",
+      "text": "The median I² across the 52 primary genera was 4.10%, but 14 genera had I² > 50%. Only seven genera had the same effect direction in all four studies. Low heterogeneity statistics were not equated with evidence of absence, particularly with only four experiments. Conversely, several taxa showed both substantial heterogeneity and inconsistent direction. For *Escherichia-Shigella*, the pooled CLR difference was 1.212 (95% CI −2.091 to 4.515; HKSJ P = 0.3273; BH q = 0.7635), with τ² = 3.228, I² = 77.6%, Cochran Q P = 0.0063 and three of four study effects in the pooled direction. Thus, the analysis did not support a reproducible relative increase in this genus-level pathogen-associated label across the four challenge models."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Sensitivity analyses and robustness"
+    },
+    {
+      "type": "paragraph",
+      "text": "Changing the pseudocount from 0.5 to 0.1 or 1.0 preserved effect estimates closely. Across the 52 shared estimable genera, direction concordance with the primary analysis was 98.08% and 100%, respectively; Spearman correlations of effect estimates were 0.9918 and 0.9970, and median absolute effect changes were 0.0402 and 0.0174. Neither alternative pseudocount produced a BH-significant genus in the four-study analysis."
+    },
+    {
+      "type": "paragraph",
+      "text": "Excluding Nie and rebuilding the common reference from Li, Miao and Du retained 45 samples, 54 reference genera and 54 estimable meta-analyses. *Dorea* (effect = −0.434, 95% CI −0.497 to −0.372; BH q = 0.0419) and *Negativibacillus* (0.589, 0.489 to 0.689; BH q = 0.0419) passed BH at pseudocount 0.5. However, neither was BH-significant with pseudocounts 0.1 or 1.0, neither passed BY adjustment, and neither had modified-Hartung P < 0.05. These isolated results were therefore considered sensitivity-dependent rather than robust positive evidence."
+    },
+    {
+      "type": "paragraph",
+      "text": "Excluding Du and rebuilding the reference from Li, Nie and Miao retained 50 samples and 67 reference genera, all estimable. No genus passed BH adjustment; the minimum q was 0.8316. *Dorea* was the only nominal HKSJ result (effect = −0.442, 95% CI −0.827 to −0.057; P = 0.0386; BH q = 0.8316). The four nominally negative primary genera remained negative in both rebuilt-reference analyses, although their significance did not persist across corrections and study omissions. For the 52 genera shared with the primary analysis, direction concordance was 90.38% after excluding Nie and 88.46% after excluding Du, with Spearman effect correlations of 0.8938 and 0.8992, respectively. Fixed-reference leave-one-study-out results and complete rebuilt-reference outputs are provided in the supplementary tables and forest files."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Discussion"
+    },
+    {
+      "type": "paragraph",
+      "text": "This cross-study reanalysis evaluated whether colonic bacterial responses to ETEC challenge were reproducible beyond the context of any single piglet experiment. The principal finding was the absence of genus-level associations that remained supported after multiplicity correction in the four-study analysis. Four taxa—*Dorea*, *Holdemanella*, *Tractidigestivibacter* and *Segatella*—showed negative pooled CLR effects with the same direction in every experiment, but their nominal HKSJ results did not withstand BH adjustment, BY adjustment or modified-Hartung inference. In addition, direction agreement across all studies was uncommon among the complete reference set, and a substantial subset of genera displayed high heterogeneity. These findings support cautious, study-aware synthesis rather than a universal list of ETEC-responsive bacterial genera."
+    },
+    {
+      "type": "paragraph",
+      "text": "The four nominally consistent negative signals are useful for generating hypotheses because their direction did not change when either Nie or Du was removed and the reference set was rebuilt. Nevertheless, direction consistency is not equivalent to statistical or biological validation. The pooled effect is expressed relative to the geometric mean of the common-reference genera. A negative CLR estimate can arise from a decrease in the numerator, an increase in other reference taxa, or a combination of both; it cannot establish a reduction in absolute cell numbers. The modest number of studies and animals, zero-inflated count distributions and reference-set dependence further limit inference. The modified-Hartung results and pseudocount sensitivity analyses illustrate why the nominal confidence intervals should not be promoted as confirmed taxon-level responses."
+    },
+    {
+      "type": "paragraph",
+      "text": "The genus-level *Escherichia-Shigella* result is particularly relevant to interpretation of ETEC-challenge studies. Challenge with ETEC might be expected to increase the relative representation of this broad label in some experiments, but the pooled estimate was imprecise and highly heterogeneous, and one study effect opposed the pooled direction. Differences in challenge strain, inoculum, sampling time, host baseline community and read-processing route could all contribute to this variability. Moreover, 16S rRNA gene profiles cannot distinguish the administered ETEC strain from other organisms assigned to *Escherichia-Shigella*. The present result therefore neither confirms nor excludes successful challenge in any source experiment; it shows only that a reproducible genus-level relative response was not supported across these four datasets."
+    },
+    {
+      "type": "paragraph",
+      "text": "Heterogeneity statistics also require careful interpretation. The median I² was low, yet 14 of 52 genera had I² above 50%, and only seven had a consistent direction in all four studies. With four studies, τ² and I² are imprecise and an estimate of zero does not demonstrate biological homogeneity. Conversely, large I² values identify variability that deserves attention but do not identify its cause. The studies differed in ETEC strain and dose, terminal sampling day, housing, amplicon region and archived read structure. These factors were deliberately kept as between-study differences rather than removed by pooling ASVs or aligning non-identical amplicons."
+    },
+    {
+      "type": "paragraph",
+      "text": "The sensitivity analyses reinforce this cautious conclusion. Alternative pseudocounts had little influence on the overall effect ranking in the four-study analysis, indicating that the main null result was not created by choosing 0.5. In contrast, study omission and reference reconstruction had a larger influence on effect directions and statistical significance. Two genera passed BH after Nie was omitted at the primary pseudocount, but this signal disappeared under alternative pseudocounts, BY correction and modified-Hartung inference. No genus passed BH after Du was omitted. Selectively reporting the Nie-omitted result would therefore overstate reproducibility. Because CLR values are centred on different reference sets in the rebuilt analyses, the correlations are descriptive stability diagnostics rather than exact replication of an unchanged estimand."
+    },
+    {
+      "type": "paragraph",
+      "text": "Methodologically, this study demonstrates the value of reconstructing experimental units and processing routes before quantitative synthesis. Run accessions cannot automatically be interpreted as independent animals, and shared BioSample records cannot be assumed to represent one animal or one pen. Nie required a forward-read-only workflow, Miao supplied already merged amplicons, and Du required primer trimming and paired merging but also showed substantial chimera attrition and a nonconverged forward error model. Retaining these distinctions avoids false precision from an apparently uniform pipeline. It also explains why the analysis focused on complete-lineage genus identifiers and within-study contrasts instead of cross-study ASV identities."
+    },
+    {
+      "type": "paragraph",
+      "text": "For future ETEC-challenge research, reproducibility would be strengthened by archiving both mates with clear run-to-animal mapping, reporting pen and randomization structures, standardizing terminal sampling windows where feasible, and preserving detailed processing metadata. Absolute microbial quantification, strain-resolved measurements and paired host phenotypes would address questions that relative 16S profiles cannot answer. The nominally consistent genera identified here can be evaluated in such prospective studies, but they should not yet be used as diagnostic markers or interpreted as mediators of intestinal-barrier or inflammatory outcomes."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Limitations"
+    },
+    {
+      "type": "paragraph",
+      "text": "This analysis has several important limitations. First, only four independent experiments were available, with 5–10 eligible units per treatment group. Random-effects estimation and HKSJ inference with so few studies have limited power and imprecise heterogeneity estimates. Null adjusted results should therefore be interpreted as insufficient evidence for reproducible associations, not proof that ETEC has no microbial effects."
+    },
+    {
+      "type": "paragraph",
+      "text": "Second, public metadata were not equally complete. Du was included conditionally using distinct management-library keys, but original animal identifiers and pen-level allocation could not be fully recovered. Its contribution assumes that these keys represent the separate animals reported in the article. The dedicated Du-exclusion analysis addressed the influence of this assumption but could not repair the missing metadata. Pen-level clustering could not be modelled, and unrestricted treatment-label permutation was not considered valid."
+    },
+    {
+      "type": "paragraph",
+      "text": "Third, amplicon intervals and archived reads differed. Nie provided only forward reads, Miao provided already merged primer-trimmed amplicons, and Li and Du required separate paired-end workflows. Miao and Du had nonmonotonic high-quality-score substitution curves, and the Du forward error model did not converge within 10 rounds. Du also had high ASV-level chimera attrition and lower read retention than the other studies. Frozen settings and sensitivity analyses make these decisions transparent, but they cannot eliminate measurement differences or guarantee equivalent error control across studies."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fourth, the CLR analysis is conditional on the common reference set, prevalence rule and pseudocount. Genera lacking an identical complete-lineage row in every study were not treated as absent, and taxa outside the common reference were not synthesised. Alternative pseudocounts and rebuilt-reference analyses quantify some of this dependence, but CLR effects remain relative abundances on a log scale rather than absolute bacterial loads. Genus-level SILVA labels also do not resolve ETEC strains or provide functional mechanisms."
+    },
+    {
+      "type": "paragraph",
+      "text": "Finally, the synthesis was restricted to terminal colonic libraries from basal-diet control and ETEC-challenge groups. It did not evaluate dietary interventions, longitudinal responses, other intestinal sites, animal-level barrier associations or causal mediation. The findings are consequently exploratory and should not be extrapolated to diagnostic performance, absolute pathogen burden or host clinical outcomes."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Conclusions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Across four public ETEC-challenge experiments comprising 61 eligible terminal colonic libraries, no genus-level CLR association passed the primary multiplicity correction. Four genera showed nominally significant, directionally consistent negative effects, but these signals were not robust to conservative sensitivity inference and do not establish absolute depletion or diagnostic value. Substantial heterogeneity in a subset of taxa and changes in significance after study exclusion further demonstrate that single-study microbial findings should not be assumed to generalize across ETEC models. Rigorous experimental-unit reconstruction, transparent read-specific processing and study-level sensitivity analysis are essential for reproducible microbiome synthesis. Larger, well-annotated independent studies with complete raw reads and complementary absolute or strain-resolved measurements are required before defining consistent microbial responses to ETEC challenge."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Data availability"
+    },
+    {
+      "type": "paragraph",
+      "text": "The public sequence datasets analysed in this study are available under BioProject accessions PRJEB36303, PRJNA875031, PRJNA1185907 and PRJNA1110050. PRJNA885119 was evaluated but excluded because treatment mappings could not be reconstructed unambiguously. Run-level inclusion, experimental-unit keys, processing decisions and terminal QC outcomes are provided in the supplementary manifests. The analysis scripts, sample manifests, genus-count tables, ASV keys, taxonomy assignments and statistical outputs are publicly available at https://github.com/Guan-xuan-cheng/etec-cross-study-microbiome and are also provided in Supplementary File 5. No new sequencing data were generated."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Ethics statement"
+    },
+    {
+      "type": "paragraph",
+      "text": "This study involved secondary analysis of publicly available sequencing data and did not involve new animal procedures. Ethical approvals for the original animal experiments are reported in the corresponding source publications."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Author contributions"
+    },
+    {
+      "type": "paragraph",
+      "text": "[To be completed by the authors before submission.]"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Funding"
+    },
+    {
+      "type": "paragraph",
+      "text": "[To be completed by the authors before submission.]"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Conflict of interest"
+    },
+    {
+      "type": "paragraph",
+      "text": "[To be completed by the authors before submission.]"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Acknowledgements"
+    },
+    {
+      "type": "paragraph",
+      "text": "[To be completed by the authors before submission; no individual or organization has been named without author confirmation.]"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "References"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aitchison J. *The Statistical Analysis of Compositional Data*. London: Chapman and Hall; 1986. doi:10.1007/978-94-009-4109-0."
+    },
+    {
+      "type": "paragraph",
+      "text": "Callahan BJ, McMurdie PJ, Rosen MJ, Han AW, Johnson AJA, Holmes SP. DADA2: High-resolution sample inference from Illumina amplicon data. *Nature Methods*. 2016;13:581–583. doi:10.1038/nmeth.3869."
+    },
+    {
+      "type": "paragraph",
+      "text": "Du M, Liu X, Ji X, Wang Y, Liu X, Zhao C, Jin E, Gu Y, Wang H, Zhang F. Berberine alleviates enterotoxigenic *Escherichia coli*-induced intestinal mucosal barrier function damage in a piglet model by modulation of the intestinal microbiome. *Frontiers in Nutrition*. 2025;11:1494348 (volume 2024). doi:10.3389/fnut.2024.1494348."
+    },
+    {
+      "type": "paragraph",
+      "text": "Gloor GB, Macklaim JM, Pawlowsky-Glahn V, Egozcue JJ. Microbiome datasets are compositional: and this is not optional. *Frontiers in Microbiology*. 2017;8:2224. doi:10.3389/fmicb.2017.02224."
+    },
+    {
+      "type": "paragraph",
+      "text": "IntHout J, Ioannidis JPA, Borm GF. The Hartung–Knapp–Sidik–Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian–Laird method. *BMC Medical Research Methodology*. 2014;14:25. doi:10.1186/1471-2288-14-25."
+    },
+    {
+      "type": "paragraph",
+      "text": "Li Q, Peng X, Burrough ER, Sahin O, Gould SA, Gabler NK, Loving CL, Dorman KS, Patience JF. Dietary soluble and insoluble fiber with or without enzymes altered the intestinal microbiota in weaned pigs challenged with enterotoxigenic *E. coli* F18. *Frontiers in Microbiology*. 2020;11:1110. doi:10.3389/fmicb.2020.01110."
+    },
+    {
+      "type": "paragraph",
+      "text": "Luise D, Lauridsen C, Bosi P, Trevisi P. Methodology and application of *Escherichia coli* F4 and F18 encoding infection models in post-weaning pigs. *Journal of Animal Science and Biotechnology*. 2019;10:53. doi:10.1186/s40104-019-0352-7."
+    },
+    {
+      "type": "paragraph",
+      "text": "Luppi A. Swine enteric colibacillosis: diagnosis, therapy and antimicrobial resistance. *Porcine Health Management*. 2017;3:16. doi:10.1186/s40813-017-0063-4."
+    },
+    {
+      "type": "paragraph",
+      "text": "Martin M. Cutadapt removes adapter sequences from high-throughput sequencing reads. *EMBnet.journal*. 2011;17(1):10–12. doi:10.14806/ej.17.1.200."
+    },
+    {
+      "type": "paragraph",
+      "text": "McMurdie PJ, Holmes S. Waste not, want not: why rarefying microbiome data is inadmissible. *PLoS Computational Biology*. 2014;10:e1003531. doi:10.1371/journal.pcbi.1003531."
+    },
+    {
+      "type": "paragraph",
+      "text": "Miao J, Cui L, Zeng H, Hou M, Wang J, Hang S. *Lactiplantibacillus plantarum* L47 and inulin affect colon and liver inflammation in piglets challenged by enterotoxigenic *Escherichia coli* through regulating gut microbiota. *Frontiers in Veterinary Science*. 2024;11:1496893. doi:10.3389/fvets.2024.1496893."
+    },
+    {
+      "type": "paragraph",
+      "text": "Nie X, Lu Q, Yin Y, He Z, Bai Y, Zhu C. Microbiome and metabolome analyses reveal significant alterations of gut microbiota and bile acid metabolism in ETEC-challenged weaned piglets by dietary berberine supplementation. *Frontiers in Microbiology*. 2024;15:1428287. doi:10.3389/fmicb.2024.1428287."
+    },
+    {
+      "type": "paragraph",
+      "text": "Quast C, Pruesse E, Yilmaz P, Gerken J, Schweer T, Yarza P, Peplies J, Glöckner FO. The SILVA ribosomal RNA gene database project: improved data processing and web-based tools. *Nucleic Acids Research*. 2013;41:D590–D596. doi:10.1093/nar/gks1219."
+    },
+    {
+      "type": "paragraph",
+      "text": "Röver C, Knapp G, Friede T. Hartung–Knapp–Sidik–Jonkman approach and its modification for random effects meta-analysis with few studies. *BMC Medical Research Methodology*. 2015;15:99. doi:10.1186/s12874-015-0091-1."
+    },
+    {
+      "type": "paragraph",
+      "text": "Viechtbauer W. Conducting meta-analyses in R with the metafor package. *Journal of Statistical Software*. 2010;36(3):1–48. doi:10.18637/jss.v036.i03."
+    },
+    {
+      "type": "paragraph",
+      "text": "Zgheib R, Anani H, Meng MM, Mailhe M, Ricaboni D, Morand A, Caputo A, Traore SI, Fontanini A, Armstrong N, Raoult D, Fournier PE. New human-associated species of the family Atopobiaceae and proposal to reclassify members of the genus *Olsenella*. *International Journal of Systematic and Evolutionary Microbiology*. 2021;71(5):004819. doi:10.1099/ijsem.0.004819."
+    },
+    {
+      "type": "pagebreak"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Tables"
+    },
+    {
+      "type": "caption",
+      "text": "**Table 1. Designs, challenge models, amplicon intervals and experimental-unit evidence of the four public ETEC-challenge experiments.**"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Study",
+        "BioProject",
+        "Challenge and terminal sampling",
+        "Amplicon and read route",
+        "Control/ETEC n",
+        "Experimental-unit evidence"
+      ],
+      "rows": [
+        [
+          "Li 2020",
+          "PRJEB36303",
+          "ETEC F18; LT/STb/EAST1; 6 mL of approximately 3.5×10^9 CFU/mL on day 7 post-weaning; Days 14–15 post-weaning; mid-colon digesta",
+          "515F/806R; V4; Primer-trimmed paired-end; denoise and merge",
+          "10/10",
+          "Individually housed pig"
+        ],
+        [
+          "Nie 2024",
+          "PRJNA875031",
+          "ETEC K88; 10 mL of 1×10^9 CFU/mL on days 15 and 17; Day 18; colonic digesta",
+          "341F/806R; V3–V4; Deposited forward reads only; no merging",
+          "8/8",
+          "Original replicate with one terminal piglet per replicate"
+        ],
+        [
+          "Miao 2024",
+          "PRJNA1185907",
+          "E. coli K88 CVCC224; 10 mL of 1×10^9 CFU/mL on day 22; Day 24; colonic contents",
+          "515F/907R; V4–V5; Deposited merged primer-trimmed single amplicons",
+          "7/7",
+          "Individually caged pig"
+        ],
+        [
+          "Du 2025 (volume 2024)",
+          "PRJNA1110050",
+          "E. coli F4 (K88ac) CVCC1500; 10 mL of 1×10^8 CFU/mL for three consecutive days; Day 25; colonic digesta",
+          "341F/806R; V3–V4; Anchored primer trimming; paired-end denoise and merge",
+          "6/5",
+          "Management-library key; original animal IDs and pen structure incompletely recovered"
+        ]
+      ],
+      "widths": [
+        900,
+        1100,
+        2350,
+        1900,
+        750,
+        2000
+      ],
+      "fontSize": 14,
+      "alignNumeric": false
+    },
+    {
+      "type": "caption",
+      "text": "**Table 2. Study-specific DADA2 sequence outputs and SILVA annotation summaries.** Counts are reported before terminal sample QC; single-read workflows use the same tracking-column names as paired workflows only for schema compatibility and do not imply paired-end merging."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Study",
+        "Libraries",
+        "Nonchimeric ASVs",
+        "Bacterial ASVs",
+        "Genus-assigned ASVs",
+        "Genus rows",
+        "ASV length (bp)",
+        "Nonchimeric retention: median (minimum), %"
+      ],
+      "rows": [
+        [
+          "Li 2020",
+          "20",
+          "1383",
+          "1372",
+          "897",
+          "191",
+          "252–255",
+          "75.84 (71.39)"
+        ],
+        [
+          "Nie 2024",
+          "16",
+          "2350",
+          "2336",
+          "1306",
+          "234",
+          "230–230",
+          "71.98 (34.60)"
+        ],
+        [
+          "Miao 2024",
+          "14",
+          "2711",
+          "2674",
+          "1621",
+          "296",
+          "201–431",
+          "92.77 (90.50)"
+        ],
+        [
+          "Du 2025",
+          "11",
+          "6511",
+          "6496",
+          "3133",
+          "268",
+          "228–431",
+          "28.27 (24.13)"
+        ]
+      ],
+      "widths": [
+        1000,
+        700,
+        1050,
+        1000,
+        1100,
+        850,
+        1100,
+        2200
+      ],
+      "fontSize": 15,
+      "alignNumeric": false
+    },
+    {
+      "type": "caption",
+      "text": "**Table 3. Genus-level CLR random-effects meta-analysis results.** The primary table reports all 52 estimable common-reference genera without selection by significance. Effect estimates are on the natural-log CLR scale. BH adjustment is primary; BY and modified-Hartung inference are sensitivity analyses. Complete numerical fields, including BY-adjusted values and τ², are provided in Table S6."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Genus",
+        "k",
+        "CLR effect (95% CI)",
+        "HKSJ P",
+        "BH q",
+        "I² (%)",
+        "Direction n/k",
+        "Modified-Hartung P"
+      ],
+      "rows": [
+        [
+          "*Tractidigestivibacter*",
+          "4",
+          "-0.806 (-1.487 to -0.124)",
+          "0.0328",
+          "0.476",
+          "0.0",
+          "4/4",
+          "0.103"
+        ],
+        [
+          "*Holdemanella*",
+          "4",
+          "-0.192 (-0.346 to -0.038)",
+          "0.0286",
+          "0.476",
+          "0.0",
+          "4/4",
+          "0.611"
+        ],
+        [
+          "*Dorea*",
+          "4",
+          "-0.390 (-0.606 to -0.175)",
+          "0.0103",
+          "0.476",
+          "0.0",
+          "4/4",
+          "0.238"
+        ],
+        [
+          "*Segatella*",
+          "4",
+          "-0.971 (-1.828 to -0.114)",
+          "0.0366",
+          "0.476",
+          "0.0",
+          "4/4",
+          "0.0641"
+        ],
+        [
+          "*Gemmiger*",
+          "4",
+          "0.352 (-0.052 to 0.755)",
+          "0.0695",
+          "0.602",
+          "0.0",
+          "3/4",
+          "0.244"
+        ],
+        [
+          "*Phascolarctobacterium*",
+          "4",
+          "0.204 (-0.021 to 0.429)",
+          "0.0632",
+          "0.602",
+          "0.0",
+          "3/4",
+          "0.264"
+        ],
+        [
+          "*Clostridium*",
+          "4",
+          "1.010 (-0.253 to 2.273)",
+          "0.0843",
+          "0.626",
+          "26.4",
+          "3/4",
+          "0.0843"
+        ],
+        [
+          "*Blautia*",
+          "4",
+          "-0.360 (-1.066 to 0.346)",
+          "0.203",
+          "0.696",
+          "0.0",
+          "3/4",
+          "0.212"
+        ],
+        [
+          "*Frisingicoccus*",
+          "4",
+          "1.084 (-0.492 to 2.661)",
+          "0.116",
+          "0.696",
+          "4.6",
+          "4/4",
+          "0.131"
+        ],
+        [
+          "*Colidextribacter*",
+          "4",
+          "-0.434 (-1.312 to 0.445)",
+          "0.214",
+          "0.696",
+          "0.0",
+          "2/4",
+          "0.296"
+        ],
+        [
+          "*Oscillospira*",
+          "4",
+          "-0.225 (-0.680 to 0.230)",
+          "0.213",
+          "0.696",
+          "0.0",
+          "3/4",
+          "0.439"
+        ],
+        [
+          "*Ruminococcus*",
+          "4",
+          "-0.613 (-1.658 to 0.432)",
+          "0.159",
+          "0.696",
+          "36.1",
+          "4/4",
+          "0.159"
+        ],
+        [
+          "*Leyella*",
+          "4",
+          "-0.577 (-1.518 to 0.364)",
+          "0.146",
+          "0.696",
+          "0.0",
+          "3/4",
+          "0.233"
+        ],
+        [
+          "*Prevotellaceae NK3B31 group*",
+          "4",
+          "-0.422 (-1.233 to 0.389)",
+          "0.197",
+          "0.696",
+          "0.0",
+          "4/4",
+          "0.205"
+        ],
+        [
+          "*Prevotellaceae UCG-003*",
+          "4",
+          "-0.299 (-0.787 to 0.189)",
+          "0.146",
+          "0.696",
+          "0.0",
+          "3/4",
+          "0.345"
+        ],
+        [
+          "*dgA-11 gut group*",
+          "4",
+          "1.373 (-1.055 to 3.802)",
+          "0.17",
+          "0.696",
+          "69.2",
+          "3/4",
+          "0.18"
+        ],
+        [
+          "*HT002*",
+          "4",
+          "-0.991 (-3.162 to 1.179)",
+          "0.242",
+          "0.703",
+          "67.0",
+          "3/4",
+          "0.244"
+        ],
+        [
+          "*Lachnospiraceae NK4A136 group*",
+          "4",
+          "0.688 (-0.824 to 2.200)",
+          "0.243",
+          "0.703",
+          "58.7",
+          "3/4",
+          "0.29"
+        ],
+        [
+          "*Lactobacillus*",
+          "4",
+          "-0.573 (-2.233 to 1.087)",
+          "0.352",
+          "0.764",
+          "58.4",
+          "3/4",
+          "0.352"
+        ],
+        [
+          "*Mediterraneibacter*",
+          "4",
+          "-0.489 (-1.796 to 0.818)",
+          "0.319",
+          "0.764",
+          "0.0",
+          "3/4",
+          "0.381"
+        ],
+        [
+          "*UCG-005*",
+          "4",
+          "0.331 (-0.619 to 1.282)",
+          "0.349",
+          "0.764",
+          "46.3",
+          "3/4",
+          "0.349"
+        ],
+        [
+          "*[Eubacterium] siraeum group*",
+          "4",
+          "0.386 (-0.685 to 1.457)",
+          "0.335",
+          "0.764",
+          "0.0",
+          "3/4",
+          "0.335"
+        ],
+        [
+          "*Acutalibacter*",
+          "4",
+          "-0.385 (-1.402 to 0.631)",
+          "0.314",
+          "0.764",
+          "37.5",
+          "3/4",
+          "0.314"
+        ],
+        [
+          "*Escherichia-Shigella*",
+          "4",
+          "1.212 (-2.091 to 4.515)",
+          "0.327",
+          "0.764",
+          "77.6",
+          "3/4",
+          "0.327"
+        ],
+        [
+          "*Lachnospiraceae UCG-010*",
+          "4",
+          "0.345 (-0.740 to 1.431)",
+          "0.386",
+          "0.803",
+          "0.0",
+          "3/4",
+          "0.386"
+        ],
+        [
+          "*Negativibacillus*",
+          "4",
+          "0.232 (-0.559 to 1.022)",
+          "0.42",
+          "0.832",
+          "34.8",
+          "3/4",
+          "0.544"
+        ],
+        [
+          "*Bacteroides*",
+          "4",
+          "0.594 (-1.496 to 2.685)",
+          "0.432",
+          "0.832",
+          "66.8",
+          "3/4",
+          "0.432"
+        ],
+        [
+          "*Collinsella*",
+          "4",
+          "-0.178 (-2.369 to 2.013)",
+          "0.813",
+          "0.899",
+          "79.4",
+          "2/4",
+          "0.813"
+        ],
+        [
+          "*Solobacterium*",
+          "4",
+          "0.479 (-1.552 to 2.509)",
+          "0.507",
+          "0.899",
+          "51.1",
+          "2/4",
+          "0.556"
+        ],
+        [
+          "*Limosilactobacillus*",
+          "4",
+          "-0.227 (-1.586 to 1.132)",
+          "0.632",
+          "0.899",
+          "32.4",
+          "2/4",
+          "0.668"
+        ],
+        [
+          "*Streptococcus*",
+          "4",
+          "0.128 (-1.140 to 1.397)",
+          "0.769",
+          "0.899",
+          "30.2",
+          "2/4",
+          "0.769"
+        ],
+        [
+          "*Christensenellaceae R-7 group*",
+          "4",
+          "0.072 (-0.649 to 0.793)",
+          "0.771",
+          "0.899",
+          "0.0",
+          "2/4",
+          "0.775"
+        ],
+        [
+          "*Anaerobutyricum*",
+          "4",
+          "-0.084 (-0.715 to 0.548)",
+          "0.702",
+          "0.899",
+          "0.0",
+          "3/4",
+          "0.76"
+        ],
+        [
+          "*Coprococcus*",
+          "4",
+          "-0.050 (-0.341 to 0.241)",
+          "0.623",
+          "0.899",
+          "0.0",
+          "2/4",
+          "0.749"
+        ],
+        [
+          "*Marvinbryantia*",
+          "4",
+          "-0.643 (-3.521 to 2.234)",
+          "0.528",
+          "0.899",
+          "77.3",
+          "2/4",
+          "0.548"
+        ],
+        [
+          "*Monoglobus*",
+          "4",
+          "0.043 (-0.369 to 0.456)",
+          "0.761",
+          "0.899",
+          "0.0",
+          "1/4",
+          "0.858"
+        ],
+        [
+          "*Intestinimonas*",
+          "4",
+          "-0.155 (-1.420 to 1.110)",
+          "0.723",
+          "0.899",
+          "74.9",
+          "2/4",
+          "0.747"
+        ],
+        [
+          "*NK4A214 group*",
+          "4",
+          "0.138 (-0.746 to 1.021)",
+          "0.654",
+          "0.899",
+          "40.3",
+          "2/4",
+          "0.654"
+        ],
+        [
+          "*Oscillibacter*",
+          "4",
+          "0.099 (-0.892 to 1.089)",
+          "0.772",
+          "0.899",
+          "0.0",
+          "2/4",
+          "0.842"
+        ],
+        [
+          "*UCG-002*",
+          "4",
+          "-0.031 (-0.374 to 0.312)",
+          "0.793",
+          "0.899",
+          "0.0",
+          "2/4",
+          "0.877"
+        ],
+        [
+          "*Candidatus Soleaferrea*",
+          "4",
+          "-0.212 (-1.717 to 1.293)",
+          "0.685",
+          "0.899",
+          "46.7",
+          "3/4",
+          "0.689"
+        ],
+        [
+          "*Faecalibacterium*",
+          "4",
+          "-0.137 (-0.874 to 0.600)",
+          "0.595",
+          "0.899",
+          "3.6",
+          "2/4",
+          "0.595"
+        ],
+        [
+          "*Family XIII AD3011 group*",
+          "4",
+          "0.101 (-0.538 to 0.739)",
+          "0.65",
+          "0.899",
+          "0.0",
+          "2/4",
+          "0.65"
+        ],
+        [
+          "*Prevotellaceae UCG-001*",
+          "4",
+          "0.179 (-1.241 to 1.599)",
+          "0.715",
+          "0.899",
+          "0.0",
+          "3/4",
+          "0.744"
+        ],
+        [
+          "*Xylanibacter*",
+          "4",
+          "0.195 (-1.030 to 1.420)",
+          "0.647",
+          "0.899",
+          "41.0",
+          "1/4",
+          "0.656"
+        ],
+        [
+          "*Rikenellaceae RC9 gut group*",
+          "4",
+          "-0.167 (-0.912 to 0.579)",
+          "0.529",
+          "0.899",
+          "0.0",
+          "2/4",
+          "0.583"
+        ],
+        [
+          "*Parabacteroides*",
+          "4",
+          "0.170 (-1.867 to 2.208)",
+          "0.807",
+          "0.899",
+          "78.9",
+          "2/4",
+          "0.807"
+        ],
+        [
+          "*Ligilactobacillus*",
+          "4",
+          "-0.051 (-1.357 to 1.254)",
+          "0.908",
+          "0.926",
+          "44.7",
+          "3/4",
+          "0.915"
+        ],
+        [
+          "*UCG-008*",
+          "4",
+          "-0.049 (-0.993 to 0.896)",
+          "0.881",
+          "0.926",
+          "0.0",
+          "2/4",
+          "0.881"
+        ],
+        [
+          "*Fournierella*",
+          "4",
+          "-0.071 (-1.815 to 1.673)",
+          "0.906",
+          "0.926",
+          "73.1",
+          "1/4",
+          "0.906"
+        ],
+        [
+          "*Helicobacter*",
+          "4",
+          "0.111 (-2.436 to 2.658)",
+          "0.898",
+          "0.926",
+          "67.8",
+          "2/4",
+          "0.9"
+        ],
+        [
+          "*Shuttleworthia*",
+          "4",
+          "0.050 (-1.837 to 1.937)",
+          "0.939",
+          "0.939",
+          "69.1",
+          "2/4",
+          "0.939"
+        ]
+      ],
+      "widths": [
+        1900,
+        500,
+        1900,
+        850,
+        800,
+        750,
+        1100,
+        1200
+      ],
+      "fontSize": 14,
+      "alignNumeric": false
+    },
+    {
+      "type": "caption",
+      "text": "**Table 4. Effect-estimate stability under alternative pseudocounts and complete exclusion of Nie or Du with reference-set reconstruction.** Direction concordance and Spearman correlations compare the 52 genera shared with the primary analysis. Analyses with different reference sets do not represent an unchanged CLR estimand."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Analysis",
+        "Shared estimable genera",
+        "Direction concordance (%)",
+        "Median absolute effect change",
+        "Spearman ρ"
+      ],
+      "rows": [
+        [
+          "Pseudocount 0.1",
+          "52",
+          "98.08",
+          "0.0402",
+          "0.9918"
+        ],
+        [
+          "Pseudocount 1.0",
+          "52",
+          "100.00",
+          "0.0174",
+          "0.9970"
+        ],
+        [
+          "Exclude Nie; rebuilt reference",
+          "52",
+          "90.38",
+          "0.1265",
+          "0.8938"
+        ],
+        [
+          "Exclude Du; rebuilt reference",
+          "52",
+          "88.46",
+          "0.1109",
+          "0.8992"
+        ]
+      ],
+      "widths": [
+        2600,
+        1400,
+        1600,
+        1800,
+        1600
+      ],
+      "fontSize": 16,
+      "alignNumeric": false
+    },
+    {
+      "type": "pagebreak"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Figures"
+    },
+    {
+      "type": "caption",
+      "text": "**Figure 1. Sequence-processing retention across the four independent experiments.** Each point represents one candidate terminal colonic library with valid sequence files. Retention is the number of nonchimeric sequences divided by the number of processed input reads for single-read workflows or processed input pairs for paired-end workflows. Horizontal lines indicate study-specific medians. Du library SRR29048627 was excluded before sequence QC because its declared reverse-read file was invalid and is therefore not plotted. The figure summarizes technical processing only and does not represent treatment effects."
+    },
+    {
+      "type": "image",
+      "path": "D:\\KimiData\\kimi\\Workspaces\\工作区\\论文材料\\pig_etec_starter_extracted\\pig_etec_starter\\deliverables\\figures\\Figure_1_sequence_retention.png",
+      "widthInches": 6.25
+    },
+    {
+      "type": "caption",
+      "text": "**Figure 2. Within-study bacterial alpha diversity and genus-level Bray–Curtis ordination.** Upper panels show Shannon diversity calculated from unrarefied bacterial ASV counts; boxes show medians and interquartile ranges and all eligible terminal libraries are shown as points. Lower panels show principal coordinates analysis of genus-level Bray–Curtis distances calculated independently within each study. Axis labels report the fractions of positive eigenvalue sums explained by the first two axes. Ordinations and diversity summaries are descriptive; no cross-amplicon ordination or unrestricted treatment-label permutation was performed."
+    },
+    {
+      "type": "image",
+      "path": "D:\\KimiData\\kimi\\Workspaces\\工作区\\论文材料\\pig_etec_starter_extracted\\pig_etec_starter\\deliverables\\figures\\Figure_2_within_study_diversity.png",
+      "widthInches": 6.25
+    },
+    {
+      "type": "caption",
+      "text": "**Figure 3. Genus-level composition within each independent experiment.** Bars represent individual eligible terminal libraries, ordered as control followed by ETEC within each study and separated by a vertical line. The denominator is total retained bacterial reads. The ten genera with the largest equally weighted across-library relative-abundance sums are shown individually; all other assigned genera and bacterial reads without a usable genus assignment remain visible as separate categories. Different amplicon intervals and read routes preclude interpreting panel-to-panel differences as study effects."
+    },
+    {
+      "type": "image",
+      "path": "D:\\KimiData\\kimi\\Workspaces\\工作区\\论文材料\\pig_etec_starter_extracted\\pig_etec_starter\\deliverables\\figures\\Figure_3_genus_composition.png",
+      "widthInches": 6.25
+    },
+    {
+      "type": "caption",
+      "text": "**Figure 4. Study-specific and pooled CLR effects for the eight estimable genera with the smallest primary BH-adjusted values.** Points and horizontal lines show within-study CLR mean differences (ETEC minus control) and Welch 95% confidence intervals. Diamonds show pooled REML estimates with Hartung–Knapp–Sidik–Jonkman 95% confidence intervals. Positive values indicate higher abundance relative to the geometric mean of the fixed common-reference genera, not higher absolute bacterial load. Display order is a visualization rule only; all estimable genera, including null findings, are reported in the supplementary results and complete forest-plot file."
+    },
+    {
+      "type": "image",
+      "path": "D:\\KimiData\\kimi\\Workspaces\\工作区\\论文材料\\pig_etec_starter_extracted\\pig_etec_starter\\deliverables\\figures\\Figure_4_genus_meta_forest.png",
+      "widthInches": 6.25
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "study_id": "PRJNA1185907",
+  "forward_primer": "GTGCCGCCAGCMGCCGG",
+  "reverse_primer": "CCGTCAATTCMTTTRAGTTT",
+  "primer_source": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2024.1496893/full",
+  "note": "Forward sequence transcribed from the article after removing the barcode label and whitespace; the 907R internal typographic hyphen was removed."
+}

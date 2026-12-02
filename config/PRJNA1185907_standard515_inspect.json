@@ -1,0 +1,7 @@
+{
+  "study_id": "PRJNA1185907",
+  "forward_primer": "GTGCCAGCMGCCGCGGTAA",
+  "reverse_primer": "CCGTCAATTCMTTTRAGTTT",
+  "primer_source": "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2024.1496893/full",
+  "note": "Common 515F candidate; the article prints an inconsistent forward sequence, so the published variant is tested separately."
+}

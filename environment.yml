@@ -1,0 +1,21 @@
+name: pig16s
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - cutadapt
+  - pigz
+  - bioconductor-dada2
+  - r-jsonlite
+  - r-ggplot2
+  - r-metafor
+  - r-vegan
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - pillow
+  - pypdf
+  - python-docx

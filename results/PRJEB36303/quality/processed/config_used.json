@@ -1,0 +1,30 @@
+{
+  "study_id": "PRJEB36303",
+  "manifest": "metadata/primary_by_study/PRJEB36303_primary.tsv",
+  "processed_manifest": "metadata/processed_PRJEB36303.tsv",
+  "prepared_dir": "trimmed/PRJEB36303_v1",
+  "output_dir": "results/PRJEB36303",
+  "read_layout": "paired",
+  "forward_primer": "GTGCCAGCMGCCGCGGTAA",
+  "reverse_primer": "GGACTACHVGGGTWTCTAAT",
+  "primer_source": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.01110/full",
+  "primers_reviewed": true,
+  "primer_evidence": "All 20 libraries contain 251-bp reads in both directions, with zero sampled paired-ID mismatches. Exact 515F and 806R start fractions were zero in all 40 FASTQ files across the first 10000 pairs per library (qc/PRJEB36303_structure.tsv). Read starts instead match the expected post-primer V4 sequence context. No additional primer trimming is applied; full paired-record validation is performed without altering reads.",
+  "primer_action": "already_removed",
+  "truncation_reviewed": true,
+  "trunc_len_f": 240,
+  "trunc_len_r": 200,
+  "min_overlap": 12,
+  "max_ee": [
+    2,
+    2
+  ],
+  "trunc_q": 2,
+  "threads": 2,
+  "minimum_depth": null,
+  "expected_amplicon_min": null,
+  "expected_amplicon_max": null,
+  "taxonomy_trainset": "reference/silva_nr99_v138.2_toGenus_trainset.fa.gz",
+  "analysis_note": "Terminal mid-colon samples; basal-diet NC versus ETEC-challenged PC only. Frozen after blinded-to-group numeric QC review. R1=240 bp (mean Phred 34.803 at position 240) and R2=200 bp (26.124); the reverse read deteriorates markedly beyond 200 bp. minOverlap=12; no expected amplicon-length filter; merged-length distribution will be reviewed before taxonomy.",
+  "truncation_evidence": "Frozen after blinded-to-group numeric QC review. R1=240 bp (mean Phred 34.803 at position 240) and R2=200 bp (26.124); the reverse read deteriorates markedly beyond 200 bp. minOverlap=12; no expected amplicon-length filter; merged-length distribution will be reviewed before taxonomy."
+}

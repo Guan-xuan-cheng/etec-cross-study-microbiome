@@ -1,0 +1,17 @@
+sample_id	study_id	group	total_nonchim_reads	total_bacterial_reads	assigned_genus_reads	bacterial_unassigned_genus_reads	excluded_non_target_reads	genus_assignment_fraction_of_bacterial	minimum_depth	depth_basis	depth_flag	zero_assigned_genus_reads
+SRR21417433	PRJNA875031	control	41482	41445	30431	11014	37	0.734250211123175		total_bacterial_reads	not_configured	FALSE
+SRR21417418	PRJNA875031	ETEC	65166	65151	44562	20589	15	0.683980291937192		total_bacterial_reads	not_configured	FALSE
+SRR21417419	PRJNA875031	ETEC	62398	62378	43209	19169	20	0.692696142870884		total_bacterial_reads	not_configured	FALSE
+SRR21417423	PRJNA875031	ETEC	68293	67350	48395	18955	943	0.718559762435041		total_bacterial_reads	not_configured	FALSE
+SRR21417428	PRJNA875031	control	64694	64309	51295	13014	385	0.797633301715157		total_bacterial_reads	not_configured	FALSE
+SRR21417429	PRJNA875031	control	61661	61514	39801	21713	147	0.647023441818123		total_bacterial_reads	not_configured	FALSE
+SRR21417420	PRJNA875031	ETEC	66324	66204	45317	20887	120	0.684505467947556		total_bacterial_reads	not_configured	FALSE
+SRR21417422	PRJNA875031	ETEC	61605	61506	46359	15147	99	0.753731343283582		total_bacterial_reads	not_configured	FALSE
+SRR21417426	PRJNA875031	control	37322	37247	26244	11003	75	0.704593658549682		total_bacterial_reads	not_configured	FALSE
+SRR21417430	PRJNA875031	control	30717	30323	22511	7812	394	0.742373775681826		total_bacterial_reads	not_configured	FALSE
+SRR21417417	PRJNA875031	ETEC	65742	65639	38566	27073	103	0.587547037584363		total_bacterial_reads	not_configured	FALSE
+SRR21417424	PRJNA875031	ETEC	66445	63270	43910	19360	3175	0.694009799272957		total_bacterial_reads	not_configured	FALSE
+SRR21417425	PRJNA875031	ETEC	65861	65659	51917	13742	202	0.790706529188687		total_bacterial_reads	not_configured	FALSE
+SRR21417431	PRJNA875031	control	55532	55131	40745	14386	401	0.739057880321416		total_bacterial_reads	not_configured	FALSE
+SRR21417434	PRJNA875031	control	47285	47259	37744	9515	26	0.798662688588417		total_bacterial_reads	not_configured	FALSE
+SRR21417427	PRJNA875031	control	66354	66332	48517	17815	22	0.731426762346982		total_bacterial_reads	not_configured	FALSE

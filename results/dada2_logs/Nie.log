@@ -1,0 +1,58 @@
+[1] TRUE
+Multithreading has been DISABLED, as forking is not supported on .Platform$OS.type 'windows'
+Read in 83339, output 44480 (53.4%) filtered sequences.
+Read in 82108, output 68894 (83.9%) filtered sequences.
+Read in 84040, output 64984 (77.3%) filtered sequences.
+Read in 82376, output 71723 (87.1%) filtered sequences.
+Read in 83055, output 69490 (83.7%) filtered sequences.
+Read in 88461, output 70921 (80.2%) filtered sequences.
+Read in 88314, output 71606 (81.1%) filtered sequences.
+Read in 88557, output 65540 (74%) filtered sequences.
+Read in 55354, output 39659 (71.6%) filtered sequences.
+Read in 88785, output 32468 (36.6%) filtered sequences.
+Read in 82017, output 69035 (84.2%) filtered sequences.
+Read in 87538, output 70852 (80.9%) filtered sequences.
+Read in 95262, output 71611 (75.2%) filtered sequences.
+Read in 84180, output 58324 (69.3%) filtered sequences.
+Read in 83020, output 50822 (61.2%) filtered sequences.
+Read in 87775, output 74261 (84.6%) filtered sequences.
+103048280 total bases in 448036 reads from 7 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 .......
+   selfConsist step 2
+   selfConsist step 3
+   selfConsist step 4
+   selfConsist step 5
+Convergence after  5  rounds.
+Warning in scale_y_log10() :
+  log-10 transformation introduced infinite values.
+Warning: Removed 180 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 180 rows containing missing values or values outside the scale range
+(`geom_line()`).
+null device 
+          1 
+Warning in scale_y_log10() :
+  log-10 transformation introduced infinite values.
+Warning: Removed 180 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 180 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Sample 1 - 44480 reads in 11253 unique sequences.
+Sample 2 - 68894 reads in 12949 unique sequences.
+Sample 3 - 64984 reads in 13174 unique sequences.
+Sample 4 - 71723 reads in 13700 unique sequences.
+Sample 5 - 69490 reads in 14329 unique sequences.
+Sample 6 - 70921 reads in 18122 unique sequences.
+Sample 7 - 71606 reads in 17468 unique sequences.
+Sample 8 - 65540 reads in 17328 unique sequences.
+Sample 9 - 39659 reads in 11609 unique sequences.
+Sample 10 - 32468 reads in 10180 unique sequences.
+Sample 11 - 69035 reads in 14194 unique sequences.
+Sample 12 - 70852 reads in 17190 unique sequences.
+Sample 13 - 71611 reads in 18078 unique sequences.
+Sample 14 - 58324 reads in 13933 unique sequences.
+Sample 15 - 50822 reads in 9837 unique sequences.
+Sample 16 - 74261 reads in 17343 unique sequences.
+Identified 820 bimeras out of 3170 input sequences.
+DADA2 single-amplicon output written to: ./results/PRJNA875031/dada2

@@ -1,0 +1,35 @@
+[1] TRUE
+Multithreading has been DISABLED, as forking is not supported on .Platform$OS.type 'windows'
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346929_filtered.fastq.gz
+Read in 29812, output 28996 (97.3%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346955_filtered.fastq.gz
+Read in 34709, output 33667 (97%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346930_filtered.fastq.gz
+Read in 33602, output 32486 (96.7%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346944_filtered.fastq.gz
+Read in 36453, output 35315 (96.9%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346953_filtered.fastq.gz
+Read in 35354, output 34414 (97.3%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346933_filtered.fastq.gz
+Read in 39899, output 38800 (97.2%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346931_filtered.fastq.gz
+Read in 41904, output 40492 (96.6%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346934_filtered.fastq.gz
+Read in 32702, output 31808 (97.3%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346951_filtered.fastq.gz
+Read in 36707, output 35658 (97.1%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346952_filtered.fastq.gz
+Read in 34352, output 33444 (97.4%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346956_filtered.fastq.gz
+Read in 37062, output 35850 (96.7%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346932_filtered.fastq.gz
+Read in 41820, output 40562 (97%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346935_filtered.fastq.gz
+Read in 35821, output 34808 (97.2%) filtered sequences.
+Overwriting file:.\results\PRJNA1185907\dada2\filtered\SRR31346954_filtered.fastq.gz
+Read in 33346, output 32397 (97.2%) filtered sequences.
+110680050 total bases in 284735 reads from 8 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 ........
+   selfConsist step 2
+   selfConsist step 3

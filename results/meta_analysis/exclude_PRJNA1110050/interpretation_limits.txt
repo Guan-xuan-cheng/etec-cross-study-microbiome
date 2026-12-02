@@ -1,0 +1,7 @@
+Exploratory analysis; small within-study samples and few studies limit inference.
+CLR effects are changes relative to the fixed common-genus geometric mean, not absolute bacterial loads.
+Study-level permutation P values do not calibrate the meta-analysis P values.
+Primary BH adjustment and BY sensitivity are reported; neither repairs misspecified designs or biased measurements.
+LOSO fixes the complete-data reference set for stability; it is not external validation.
+Intervention validation is not implemented here: define all feature filters/reference sets on training studies only.
+Do not alter filters, pseudocounts or contrasts after inspecting significance.

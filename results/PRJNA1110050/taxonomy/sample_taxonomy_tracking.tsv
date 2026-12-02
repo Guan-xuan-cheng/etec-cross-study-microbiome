@@ -1,0 +1,12 @@
+sample_id	study_id	group	total_nonchim_reads	total_bacterial_reads	assigned_genus_reads	bacterial_unassigned_genus_reads	excluded_non_target_reads	genus_assignment_fraction_of_bacterial	minimum_depth	depth_basis	depth_flag	zero_assigned_genus_reads
+SRR29048629	PRJNA1110050	control	34465	34457	29118	5339	8	0.845053254781322		total_bacterial_reads	not_configured	FALSE
+SRR29048628	PRJNA1110050	control	34517	34503	30164	4339	14	0.874242819464974		total_bacterial_reads	not_configured	FALSE
+SRR29048617	PRJNA1110050	control	38747	38740	35307	3433	7	0.911383582860093		total_bacterial_reads	not_configured	FALSE
+SRR29048612	PRJNA1110050	control	35558	35551	29869	5682	7	0.840173272200501		total_bacterial_reads	not_configured	FALSE
+SRR29048611	PRJNA1110050	control	34946	34936	32076	2860	10	0.918136020151133		total_bacterial_reads	not_configured	FALSE
+SRR29048610	PRJNA1110050	control	33133	32612	27209	5403	521	0.83432478842144		total_bacterial_reads	not_configured	FALSE
+SRR29048609	PRJNA1110050	ETEC	39263	39236	34656	4580	27	0.883270465898665		total_bacterial_reads	not_configured	FALSE
+SRR29048608	PRJNA1110050	ETEC	32562	32553	26635	5918	9	0.818204159370872		total_bacterial_reads	not_configured	FALSE
+SRR29048607	PRJNA1110050	ETEC	43877	43861	41012	2849	16	0.935044800620141		total_bacterial_reads	not_configured	FALSE
+SRR29048606	PRJNA1110050	ETEC	36521	36512	31030	5482	9	0.849857581069237		total_bacterial_reads	not_configured	FALSE
+SRR29048626	PRJNA1110050	ETEC	50489	50479	45660	4819	10	0.904534558925494		total_bacterial_reads	not_configured	FALSE

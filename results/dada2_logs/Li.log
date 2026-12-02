@@ -1,0 +1,122 @@
+[1] TRUE
+Filtering 20 samples from PRJEB36303. No group-specific parameter settings are used.
+Multithreading has been DISABLED, as forking is not supported on .Platform$OS.type 'windows'
+Read in 46684 paired-sequences, output 36814 (78.9%) filtered paired-sequences.
+Read in 51716 paired-sequences, output 40486 (78.3%) filtered paired-sequences.
+Read in 117362 paired-sequences, output 89266 (76.1%) filtered paired-sequences.
+Read in 64369 paired-sequences, output 49024 (76.2%) filtered paired-sequences.
+Read in 38638 paired-sequences, output 28247 (73.1%) filtered paired-sequences.
+Read in 41562 paired-sequences, output 31850 (76.6%) filtered paired-sequences.
+Read in 36778 paired-sequences, output 30585 (83.2%) filtered paired-sequences.
+Read in 42890 paired-sequences, output 33546 (78.2%) filtered paired-sequences.
+Read in 85795 paired-sequences, output 66417 (77.4%) filtered paired-sequences.
+Read in 46118 paired-sequences, output 35536 (77.1%) filtered paired-sequences.
+Read in 73658 paired-sequences, output 60441 (82.1%) filtered paired-sequences.
+Read in 35909 paired-sequences, output 28130 (78.3%) filtered paired-sequences.
+Read in 56610 paired-sequences, output 46029 (81.3%) filtered paired-sequences.
+Read in 52241 paired-sequences, output 42289 (80.9%) filtered paired-sequences.
+Read in 80092 paired-sequences, output 62649 (78.2%) filtered paired-sequences.
+Read in 59056 paired-sequences, output 46442 (78.6%) filtered paired-sequences.
+Read in 51665 paired-sequences, output 40345 (78.1%) filtered paired-sequences.
+Read in 55387 paired-sequences, output 42742 (77.2%) filtered paired-sequences.
+Read in 41426 paired-sequences, output 31686 (76.5%) filtered paired-sequences.
+Read in 49374 paired-sequences, output 39259 (79.5%) filtered paired-sequences.
+106267680 total bases in 442782 reads from 10 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 ..........
+   selfConsist step 2
+   selfConsist step 3
+   selfConsist step 4
+   selfConsist step 5
+Convergence after  5  rounds.
+105450000 total bases in 527250 reads from 11 samples will be used for learning the error rates.
+Initializing error rates to maximum possible estimate.
+selfConsist step 1 ...........
+   selfConsist step 2
+   selfConsist step 3
+   selfConsist step 4
+   selfConsist step 5
+   selfConsist step 6
+Convergence after  6  rounds.
+Warning in scale_y_log10() :
+  log-10 transformation introduced infinite values.
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning in scale_y_log10() :
+  log-10 transformation introduced infinite values.
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Warning: Removed 164 rows containing missing values or values outside the scale range
+(`geom_line()`).
+Sample 1 - 36814 reads in 4224 unique sequences.
+Sample 2 - 40486 reads in 3860 unique sequences.
+Sample 3 - 89266 reads in 8962 unique sequences.
+Sample 4 - 49024 reads in 4883 unique sequences.
+Sample 5 - 28247 reads in 2730 unique sequences.
+Sample 6 - 31850 reads in 2854 unique sequences.
+Sample 7 - 30585 reads in 3950 unique sequences.
+Sample 8 - 33546 reads in 3942 unique sequences.
+Sample 9 - 66417 reads in 6877 unique sequences.
+Sample 10 - 35536 reads in 4119 unique sequences.
+Sample 11 - 60441 reads in 4175 unique sequences.
+Sample 12 - 28130 reads in 2725 unique sequences.
+Sample 13 - 46029 reads in 4397 unique sequences.
+Sample 14 - 42289 reads in 4114 unique sequences.
+Sample 15 - 62649 reads in 6530 unique sequences.
+Sample 16 - 46442 reads in 4883 unique sequences.
+Sample 17 - 40345 reads in 4492 unique sequences.
+Sample 18 - 42742 reads in 5082 unique sequences.
+Sample 19 - 31686 reads in 4209 unique sequences.
+Sample 20 - 39259 reads in 4070 unique sequences.
+Sample 1 - 36814 reads in 12282 unique sequences.
+Sample 2 - 40486 reads in 10820 unique sequences.
+Sample 3 - 89266 reads in 26099 unique sequences.
+Sample 4 - 49024 reads in 14878 unique sequences.
+Sample 5 - 28247 reads in 8484 unique sequences.
+Sample 6 - 31850 reads in 8688 unique sequences.
+Sample 7 - 30585 reads in 9574 unique sequences.
+Sample 8 - 33546 reads in 10720 unique sequences.
+Sample 9 - 66417 reads in 19701 unique sequences.
+Sample 10 - 35536 reads in 11162 unique sequences.
+Sample 11 - 60441 reads in 13367 unique sequences.
+Sample 12 - 28130 reads in 7478 unique sequences.
+Sample 13 - 46029 reads in 12042 unique sequences.
+Sample 14 - 42289 reads in 10732 unique sequences.
+Sample 15 - 62649 reads in 18890 unique sequences.
+Sample 16 - 46442 reads in 14168 unique sequences.
+Sample 17 - 40345 reads in 12618 unique sequences.
+Sample 18 - 42742 reads in 13967 unique sequences.
+Sample 19 - 31686 reads in 11212 unique sequences.
+Sample 20 - 39259 reads in 11254 unique sequences.
+36229 paired-reads (in 285 unique pairings) successfully merged out of 36596 (in 357 pairings) input.
+39902 paired-reads (in 200 unique pairings) successfully merged out of 40117 (in 253 pairings) input.
+87488 paired-reads (in 383 unique pairings) successfully merged out of 88726 (in 545 pairings) input.
+48426 paired-reads (in 264 unique pairings) successfully merged out of 48808 (in 341 pairings) input.
+27796 paired-reads (in 119 unique pairings) successfully merged out of 28103 (in 156 pairings) input.
+31392 paired-reads (in 114 unique pairings) successfully merged out of 31734 (in 138 pairings) input.
+29573 paired-reads (in 272 unique pairings) successfully merged out of 30164 (in 369 pairings) input.
+32816 paired-reads (in 264 unique pairings) successfully merged out of 33190 (in 339 pairings) input.
+65436 paired-reads (in 303 unique pairings) successfully merged out of 66124 (in 403 pairings) input.
+34857 paired-reads (in 250 unique pairings) successfully merged out of 35254 (in 315 pairings) input.
+59815 paired-reads (in 138 unique pairings) successfully merged out of 60247 (in 179 pairings) input.
+27534 paired-reads (in 182 unique pairings) successfully merged out of 27828 (in 247 pairings) input.
+45011 paired-reads (in 265 unique pairings) successfully merged out of 45665 (in 360 pairings) input.
+41467 paired-reads (in 176 unique pairings) successfully merged out of 41988 (in 242 pairings) input.
+61187 paired-reads (in 316 unique pairings) successfully merged out of 62250 (in 434 pairings) input.
+45412 paired-reads (in 281 unique pairings) successfully merged out of 46038 (in 370 pairings) input.
+39268 paired-reads (in 232 unique pairings) successfully merged out of 39978 (in 311 pairings) input.
+41640 paired-reads (in 336 unique pairings) successfully merged out of 42372 (in 438 pairings) input.
+30612 paired-reads (in 294 unique pairings) successfully merged out of 31298 (in 412 pairings) input.
+38786 paired-reads (in 243 unique pairings) successfully merged out of 38974 (in 291 pairings) input.
+Identified 15 bimeras out of 1398 input sequences.
+DADA2 output written to: ./results/PRJEB36303/dada2

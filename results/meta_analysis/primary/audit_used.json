@@ -1,0 +1,19 @@
+{
+  "metadata_audit_passed": true,
+  "independent_units_verified": false,
+  "conditional_independence_reviewed": true,
+  "independent_units_verification_scope": "Li, Nie and Miao unit structures are stated in the original articles; Du is conditionally represented by unique management-library keys consistent with the reported animal count, but original animal IDs and pen allocation are not fully archived.",
+  "independence_limitations": "Du original animal identifiers and pen-level allocation are incompletely recovered; its inclusion assumes distinct management-number libraries correspond to the reported separate animals and is tested by complete study exclusion.",
+  "no_repeated_or_shared_units_in_primary": true,
+  "experiment_id_mapping_verified": true,
+  "genus_assignment_harmonized": true,
+  "sequence_qc_passed": true,
+  "design_compatible_with_unadjusted_independent_groups": true,
+  "allow_unrestricted_permutation": false,
+  "conditional_inclusion_studies": [
+    "PRJNA1110050"
+  ],
+  "du_original_animal_ids_and_pen_structure_fully_verified": false,
+  "terminal_qc_decision_id": "D014",
+  "analysis_notes": "One terminal colonic library per eligible analysis unit is used. Li pigs were individually housed; Nie libraries map to original replicate keys with one terminal pig per replicate; Miao pigs were individually caged. Du management numbers are analysis keys rather than verified original animal IDs; shared BioSample annotation and incomplete pen structure are explicit limitations, and a complete exclusion sensitivity analysis with a rebuilt genus reference is required. No dietary intervention arms, repeated runs, unrestricted permutations or animal-level barrier correlations are included. All samples passed the frozen technical QC thresholds before any treatment effect was estimated."
+}

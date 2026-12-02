@@ -1,0 +1,235 @@
+genus_id	SRR21417433	SRR21417418	SRR21417419	SRR21417423	SRR21417428	SRR21417429	SRR21417420	SRR21417422	SRR21417426	SRR21417430	SRR21417417	SRR21417424	SRR21417425	SRR21417431	SRR21417434	SRR21417427
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Actinobacteria|Order=Bifidobacteriales|Family=Bifidobacteriaceae|Genus=Bifidobacterium	0	8	5	0	0	0	7	0	7	7	22	13	533	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Actinobacteria|Order=Micrococcales|Family=Micrococcaceae|Genus=Rothia	0	0	0	0	0	3	0	0	0	0	5	0	4	0	0	5
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Actinobacteria|Order=Mycobacteriales|Family=Corynebacteriaceae|Genus=Corynebacterium	0	3	0	0	0	0	0	0	0	0	4	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Atopobiaceae|Genus=Tractidigestivibacter	0	3	0	0	4	19	30	2	7	0	2	0	0	3	23	25
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Coriobacteriaceae|Genus=Collinsella	0	20	9	6	13	13	12	31	4	0	20	8	109	9	0	36
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Eggerthellaceae|Genus=Adlercreutzia	0	0	0	0	0	0	6	6	0	0	7	0	3	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Eggerthellaceae|Genus=Senegalimassilia	0	0	0	0	0	0	0	0	0	0	3	0	9	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Eggerthellaceae|Genus=Slackia	0	0	0	0	3	0	15	3	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Atribacterota|Class=Caldatribacteriia|Order=Caldatribacteriales|Family=Caldatribacteriaceae|Genus=Candidatus Caldatribacterium	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Acholeplasmatales|Family=Acholeplasmataceae|Genus=Anaeroplasma	32	29	0	115	3	0	37	110	78	0	359	134	5	0	0	12
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Bacillales|Family=Planococcaceae|Genus=Chungangia	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelatoclostridiaceae|Genus=Asteroleplasma	0	28	14	20	9	41	31	41	13	0	79	8	34	23	709	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelatoclostridiaceae|Genus=Catenibacterium	30	74	174	2596	756	392	3774	494	231	42	48	52	51	436	87	1503
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelatoclostridiaceae|Genus=Erysipelotrichaceae UCG-003	0	0	13	0	0	0	0	0	0	0	26	0	40	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelatoclostridiaceae|Genus=Longibaculum	0	7	0	18	20	0	0	13	6	0	0	0	0	0	0	15
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelatoclostridiaceae|Genus=Massiliomicrobiota	0	0	0	0	21	0	0	0	5	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelatoclostridiaceae|Genus=Sharpea	7	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelatoclostridiaceae|Genus=Thomasclavelia	0	0	0	0	0	0	0	0	0	0	9	0	26	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelatoclostridiaceae|Genus=UCG-004	50	35	90	44	46	48	48	145	242	27	121	140	401	182	635	10
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Allobaculum	0	0	5	54	0	0	0	19	0	0	5	0	0	0	0	35
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Anaerorhabdus	9	38	6	46	24	0	19	73	16	10	301	319	58	34	6	23
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Catenisphaera	133	247	32	347	302	251	273	249	104	46	145	1334	241	156	143	166
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Dielma	0	0	16	3	3	3	2	0	0	0	0	0	394	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Erysipelotrichaceae UCG-006	14	50	20	0	0	97	67	12	9	22	70	0	7	6	0	73
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Holdemanella	103	130	169	54	99	366	310	146	82	191	179	45	1092	43	198	235
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Holdemania	0	0	4	3	10	7	4	0	4	0	0	0	5	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Solobacterium	452	1409	9	44	118	283	834	36	0	308	57	81	189	0	40	262
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Turicibacter	8	15	56	3	14	4	11	7	0	8	0	8	0	5	6	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Aerococcaceae|Genus=Aerococcus	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Carnobacteriaceae|Genus=Trichococcus	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Enterococcaceae|Genus=Enterococcus	0	14	0	6	0	0	0	10	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Companilactobacillus	0	0	0	0	0	0	0	18	0	0	0	0	0	3	0	14
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Fructobacillus	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=HT002	219	210	0	21	66	146	148	0	209	262	646	136	75	409	1154	464
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Lactobacillus	953	3414	250	1212	1880	2677	6726	71	1916	631	4543	1196	1085	2531	10231	2570
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Ligilactobacillus	178	145	3190	18	98	805	937	49	136	125	784	321	44	112	91	877
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Limosilactobacillus	0	167	0	0	104	264	198	17	298	0	791	236	76	385	995	645
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Pediococcus	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Weissella	10	7	0	5	4	0	2	8	0	0	8	7	4	6	12	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Streptococcaceae|Genus=Streptococcus	132	573	122	42	118	143	43	131	61	77	280	42	237	178	224	186
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Staphylococcales|Family=Gemellaceae|Genus=Gemella	0	0	0	0	0	0	0	0	0	0	13	0	6	2	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Staphylococcales|Family=Staphylococcaceae|Genus=Staphylococcus	0	6	6	9	4	5	0	9	0	0	5	29	6	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Christensenellales|Family=Christensenellaceae|Genus=Christensenella	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Christensenellales|Family=Christensenellaceae|Genus=Christensenellaceae R-7 group	626	683	274	1809	453	571	781	1100	486	775	1467	1492	541	1063	363	350
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Clostridiales|Family=Clostridiaceae|Genus=Candidatus Arthromitus	0	177	209	141	167	160	184	170	113	0	213	164	185	0	0	214
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Clostridiales|Family=Clostridiaceae|Genus=Clostridium	143	2600	340	267	660	180	278	199	15	129	141	425	303	81	168	45
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Clostridiales|Family=Clostridiaceae|Genus=Sarcina	99	0	559	0	53	10	845	0	0	82	27	40	12	63	48	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Eubacteriales|Family=Anaerofustaceae|Genus=Anaerofustis	0	0	0	0	0	0	0	0	0	0	6	0	0	0	0	2
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Eubacteriales|Family=Eubacteriaceae|Genus=Eubacterium	0	0	0	0	2	5	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Eubacteriales|Family=Eubacteriaceae|Genus=Pseudoramibacter	0	0	0	0	0	16	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Defluviitaleaceae|Genus=Defluviitaleaceae UCG-011	0	0	0	0	0	26	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Bacteroides] pectinophilus group	0	0	0	0	0	0	0	6	0	0	70	0	0	0	27	5
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Eubacterium] eligens group	173	167	142	20	150	660	48	37	37	57	49	10	14	61	60	821
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Eubacterium] oxidoreducens group	0	0	0	0	0	0	0	0	0	0	2	10	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Eubacterium] ruminantium group	0	46	369	10	139	17	23	29	136	0	242	15	18	88	11	170
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Eubacterium] ventriosum group	0	6	9	26	7	0	7	0	0	0	8	4	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Eubacterium] xylanophilum group	11	24	76	76	144	90	117	93	63	0	153	43	23	151	113	58
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Ruminococcus] gauvreauii group	0	0	0	0	0	11	74	24	0	0	22	12	80	0	0	27
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Ruminococcus] gnavus group	0	0	0	165	0	0	0	10	0	0	0	0	0	13	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Acetitomaculum	0	7	9	33	15	10	27	17	3	9	15	5	0	17	4	4
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Agathobacter	37	1403	165	141	450	7152	462	288	149	142	814	129	287	258	500	11358
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Anaerobutyricum	0	0	0	18	10	9	27	0	15	5	14	0	28	9	7	4
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Anaerostipes	0	5	0	11	0	3	75	0	0	93	28	0	25	62	11	54
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Blautia	1209	163	335	1573	291	1263	735	245	185	229	349	258	228	211	677	804
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Butyribacter	0	20	0	11	0	4	4	0	0	0	13	30	0	0	0	6
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=CAG-56	0	0	0	0	0	0	0	0	0	0	7	0	49	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Catenibacillus	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Coprococcus	432	160	364	2749	481	2504	519	975	403	113	492	2385	485	156	226	351
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Dorea	0	29	112	384	74	142	159	33	27	34	67	0	61	48	90	84
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Eisenbergiella	0	23	0	34	39	0	14	0	8	0	0	0	0	0	0	8
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Enterocloster	63	118	29	0	15	182	60	24	19	26	51	53	0	0	10	96
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Faecalicatena	0	0	3	9	0	15	15	0	50	0	0	38	0	0	5	60
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Faecalimonas	0	0	30	0	14	0	0	0	0	0	0	0	7	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Falcatimonas	0	0	0	0	0	0	0	0	0	0	0	0	28	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Frisingicoccus	0	17	67	54	38	31	0	0	44	0	92	125	21	18	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Fusicatenibacter	0	0	19	16	10	12	107	12	0	0	36	13	94	0	30	75
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=GCA-900066575	24	29	19	12	0	13	0	15	0	0	0	19	8	10	0	15
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Howardella	0	0	3	0	0	0	0	0	2	0	0	0	4	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Kineothrix	0	54	37	10	26	0	0	12	750	0	19	18	0	18	8	10
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnoclostridium	127	147	43	146	463	49	109	222	138	14	229	50	46	300	281	75
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospira	0	170	151	60	19	489	404	52	22	299	85	334	57	30	41	958
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae AC2044 group	771	173	561	3210	4968	289	91	396	84	406	328	1368	28	176	1123	1683
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae FCS020 group	354	22	14	20	58	23	233	15	0	57	25	23	28	56	19	42
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae NC2004 group	0	0	7	0	10	0	0	0	2	0	7	3	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae ND3007 group	0	17	0	93	12	14	38	53	35	15	34	61	33	55	83	66
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae NK4A136 group	320	212	1046	1532	3336	315	869	358	560	0	2688	903	224	247	213	571
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae NK4B4 group	0	50	8	3	0	0	0	38	0	0	0	11	15	6	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae UCG-002	0	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae UCG-003	0	0	67	16	0	0	0	0	68	0	21	173	0	25	0	5
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae UCG-004	22	136	57	28	347	27	13	216	28	0	172	157	58	123	64	36
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae UCG-007	174	0	249	608	0	0	0	49	52	39	34	158	14	425	13	28
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae UCG-010	70	164	417	170	408	86	268	64	37	30	75	43	40	38	23	219
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae XPB1014 group	2	2252	425	711	0	55	927	1202	0	0	0	1206	84	2234	31	421
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Marvinbryantia	0	106	49	228	254	208	113	15	48	0	25	96	56	14	82	77
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Mediterraneibacter	0	0	0	107	102	135	77	129	33	0	87	18	155	92	81	77
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Oribacterium	446	1051	156	416	669	639	223	298	87	32	364	135	46	463	6	911
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=possible genus Sk018	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Roseburia	107	132	275	86	193	373	279	426	384	72	1084	428	107	340	19	250
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Shuttleworthia	98	120	115	12	330	115	104	8	115	15	70	21	0	110	11	121
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Syntrophococcus	0	0	0	0	0	0	0	0	0	0	0	0	0	6	19	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Tyzzerella	66	33	0	0	19	4	8	6	0	0	0	3	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Monoglobales|Family=Monoglobaceae|Genus=Monoglobus	96	170	71	146	432	277	150	99	324	178	298	138	9	55	12	34
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Butyricicoccaceae|Genus=Agathobaculum	0	12	43	29	66	20	23	38	19	0	9	0	27	8	58	18
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Butyricicoccaceae|Genus=UCG-008	22	62	75	17	73	48	324	91	66	0	85	51	481	372	134	118
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Butyricicoccaceae|Genus=UCG-009	205	85	90	145	147	74	254	274	375	131	62	269	49	218	117	80
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ethanoligenenaceae|Genus=Acetanaerobacterium	0	0	0	0	12	0	0	0	0	0	0	0	5	9	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ethanoligenenaceae|Genus=Ethanoligenens	0	0	0	0	0	0	17	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Colidextribacter	984	212	177	363	1695	173	53	1080	517	54	133	178	103	200	249	382
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Flavonifractor	0	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Intestinimonas	289	87	39	242	495	297	273	90	165	99	99	127	54	102	183	166
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=NK4A214 group	649	957	207	1877	1111	782	615	847	926	832	1667	1473	801	1523	804	571
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillibacter	43	62	15	225	130	42	41	417	108	0	118	47	4	111	63	37
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillospira	586	698	285	878	883	218	457	1084	696	285	548	298	152	894	637	242
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Papillibacter	0	0	0	0	8	5	0	0	0	0	3	0	6	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Pseudoflavonifractor	0	0	0	0	35	23	26	0	41	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Sporobacter	0	0	0	40	0	0	0	28	0	0	54	9	15	14	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-002	312	386	362	1250	568	600	498	1619	504	652	870	1096	1452	846	281	755
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-003	13	29	25	26	12	12	29	61	9	0	26	21	58	10	20	41
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-005	1936	696	982	2783	489	1022	5078	1587	1055	1461	3150	2852	4519	937	351	943
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-007	0	0	0	61	18	0	31	8	278	20	56	324	11	81	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=[Eubacterium] siraeum group	169	262	95	196	1378	233	400	1376	227	67	690	2025	120	273	41	233
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Acutalibacter	41	130	67	111	229	110	40	228	84	85	70	346	212	325	207	169
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Anaerofilum	7	14	0	21	136	63	35	9	9	0	22	46	0	0	0	37
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Anaerotruncus	0	0	0	0	12	0	0	0	0	0	0	0	0	0	5	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Angelakisella	116	200	168	508	511	143	185	172	617	314	61	897	306	310	51	307
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=CAG-352	0	0	0	0	0	0	0	0	0	0	0	0	124	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Candidatus Soleaferrea	12	178	50	63	68	25	33	63	0	31	172	430	99	227	106	20
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Caproiciproducens	4	7	0	10	86	11	24	24	30	0	11	0	0	17	10	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Faecalibacterium	1496	1274	662	1343	981	3257	2568	1113	703	488	874	1753	1545	1195	879	6708
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Fournierella	29	156	126	42	222	76	141	177	150	10	225	557	180	138	80	769
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Gemmiger	473	756	399	380	719	239	2146	177	126	212	118	1402	311	73	224	1204
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Hydrogenoanaerobacterium	0	0	0	0	0	0	0	0	0	0	6	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Negativibacillus	36	199	125	173	144	313	332	105	118	20	121	49	28	153	162	217
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Paludicola	359	446	150	580	173	357	96	252	77	129	112	542	68	346	20	136
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Pygmaiobacter	81	119	257	48	139	48	0	170	51	44	0	23	39	171	254	162
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Ruminococcus	556	178	271	423	327	734	359	546	389	566	1251	533	146	258	275	752
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Ruthenibacterium	21	0	0	15	20	39	0	11	36	13	15	9	69	0	7	13
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Subdoligranulum	78	416	0	57	74	54	1173	177	0	0	609	65	0	155	0	204
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptococcales|Family=Peptococcaceae|Genus=Peptococcus	11	9	5	39	27	6	8	28	15	0	11	5	7	22	44	16
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=[Eubacterium] brachy group	26	5	42	146	0	54	176	14	0	94	0	10	0	50	0	48
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=[Eubacterium] saphenum group	0	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=Anaerovorax	0	0	11	0	15	0	0	0	0	0	0	8	14	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=Family XIII AD3011 group	966	630	399	1661	883	224	327	619	653	228	599	873	424	991	491	203
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=Family XIII UCG-001	85	11	52	36	29	29	65	67	22	44	26	58	0	36	36	29
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=Mogibacterium	3	0	6	20	0	0	23	22	11	0	20	16	37	0	13	6
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Family XI|Genus=Anaerococcus	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Peptostreptococcaceae|Genus=Intestinibacter	34	111	27	37	132	35	76	85	37	28	107	48	34	262	84	10
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Peptostreptococcaceae|Genus=Paeniclostridium	0	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Peptostreptococcaceae|Genus=Peptostreptococcus	0	0	0	0	0	0	0	0	0	0	0	0	4	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Peptostreptococcaceae|Genus=Romboutsia	33	125	82	101	29	122	60	18	0	53	7	21	42	19	21	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Peptostreptococcaceae|Genus=Terrisporobacter	33	187	16	51	83	43	34	102	5	38	192	33	106	43	71	7
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Acidaminococcales|Family=Acidaminococcaceae|Genus=Acidaminococcus	0	0	0	37	28	23	0	55	11	0	0	0	0	0	46	18
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Acidaminococcales|Family=Acidaminococcaceae|Genus=Phascolarctobacterium	121	413	111	530	230	267	311	466	172	63	386	273	355	226	274	402
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Veillonellales-Selenomonadales|Family=Selenomonadaceae|Genus=Anaerovibrio	0	190	104	16	74	48	42	43	35	0	109	13	11	37	62	92
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Veillonellales-Selenomonadales|Family=Selenomonadaceae|Genus=Megamonas	35	84	1163	49	92	77	883	1026	1333	13	52	42	94	10	25	208
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Veillonellales-Selenomonadales|Family=Selenomonadaceae|Genus=Quinella	0	0	0	0	0	0	0	0	0	0	0	7	0	3	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Veillonellales-Selenomonadales|Family=Veillonellaceae|Genus=Allisonella	28	326	404	82	11	586	203	313	71	0	51	58	30	34	11	417
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Veillonellales-Selenomonadales|Family=Veillonellaceae|Genus=Megasphaera	9	128	10	245	250	326	33	27	138	0	29	67	37	373	1920	18
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Veillonellales-Selenomonadales|Family=Veillonellaceae|Genus=Veillonella	0	39	8	0	0	0	0	0	0	0	0	0	12	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Bacteroidaceae|Genus=Bacteroides	57	167	168	183	803	225	255	281	656	32	554	437	2402	511	108	246
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Barnesiellaceae|Genus=Barnesiella	0	0	0	0	0	0	0	0	0	0	6	0	40	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Barnesiellaceae|Genus=Coprobacter	0	0	0	0	0	0	0	0	0	0	0	0	7	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Dysgonomonadaceae|Genus=Petrimonas	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Marinifilaceae|Genus=Butyricimonas	33	32	33	56	37	36	54	74	11	55	31	22	317	32	42	43
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Marinifilaceae|Genus=Odoribacter	2	5	10	10	13	7	16	11	6	0	18	8	65	13	8	18
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Muribaculaceae|Genus=CAG-873	0	0	0	0	0	0	0	41	0	0	105	55	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Alloprevotella	0	0	0	0	11	0	0	7	0	0	49	11	73	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Hoylesella	103	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Leyella	595	2905	228	232	212	664	320	2906	637	738	263	112	275	298	2391	361
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Massiliprevotella	0	0	0	0	0	0	0	0	0	0	0	0	88	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Paraprevotella	0	0	12	5	4	9	6	7	3	5	7	5	61	9	7	9
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotella	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae NK3B31 group	903	441	763	1158	2794	904	187	3505	1163	1300	626	1225	240	957	223	669
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-001	17	0	41	43	26	3	32	59	56	117	264	134	32	39	0	8
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-003	290	842	400	651	2344	421	331	789	67	138	1040	713	167	2289	672	591
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-004	0	15	0	19	38	21	0	72	0	0	13	73	51	29	2	19
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Segatella	6995	4117	951	761	920	2178	957	3776	415	2172	688	842	1015	591	2723	1466
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Xylanibacter	1132	3661	279	3005	7716	373	378	3380	1604	733	578	2475	312	531	1966	299
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=Alistipes	9	10	23	8	22	30	33	34	18	11	36	7	73	16	45	29
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=dgA-11 gut group	0	42	124	21	96	0	14	109	40	26	210	110	522	191	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=hoa5-07d05 gut group	0	0	0	0	0	0	0	0	0	0	0	12	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=Rikenellaceae RC9 gut group	1035	935	272	1860	1232	909	900	1114	519	1112	880	1804	16693	4569	789	487
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Tannerellaceae|Genus=Macellibacteroides	0	0	0	0	0	0	23	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Tannerellaceae|Genus=Parabacteroides	753	1572	222	1821	1857	753	962	1746	1579	111	1101	1177	825	739	1043	453
+SILVA138.2|Kingdom=Bacteria|Phylum=Campylobacterota|Class=Campylobacteria|Order=Campylobacterales|Family=Campylobacteraceae|Genus=Campylobacter	0	5	7763	41	4	11	11	9	198	0	2	628	2051	49	0	22
+SILVA138.2|Kingdom=Bacteria|Phylum=Campylobacterota|Class=Campylobacteria|Order=Campylobacterales|Family=Helicobacteraceae|Genus=Helicobacter	0	5	233	2	3	0	0	2	0	0	13	85	1330	306	4	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Chlamydiota|Class=Chlamydiia|Order=Chlamydiales|Family=Chlamydiaceae|Genus=Chlamydia	0	0	151	0	0	0	0	27	33	0	0	3	0	0	7	14
+SILVA138.2|Kingdom=Bacteria|Phylum=Chloroflexota|Class=Anaerolineae|Order=Anaerolineales|Family=Anaerolineaceae|Genus=Leptolinea	0	0	0	0	0	0	14	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Cyanobacteriota|Class=Vampirivibrionia|Order=Gastranaerophilales|Family=Gastranaerophilaceae|Genus=CAG-196	0	50	0	6	0	0	0	21	0	6	3	16	21	18	0	4
+SILVA138.2|Kingdom=Bacteria|Phylum=Cyanobacteriota|Class=Vampirivibrionia|Order=Gastranaerophilales|Family=Gastranaerophilaceae|Genus=Zag_111	24	123	21	22	2	79	19	101	5	30	51	32	16	42	0	42
+SILVA138.2|Kingdom=Bacteria|Phylum=Deferribacterota|Class=Deferribacteres|Order=Deferribacterales|Family=Deferribacteraceae|Genus=Mucispirillum	0	8	25	0	5	0	0	0	2	9	0	0	167	0	0	4
+SILVA138.2|Kingdom=Bacteria|Phylum=Elusimicrobiota|Class=Elusimicrobia|Order=Elusimicrobiales|Family=Elusimicrobiaceae|Genus=Elusimicrobium	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0	2
+SILVA138.2|Kingdom=Bacteria|Phylum=Fibrobacterota|Class=Fibrobacteria|Order=Fibrobacterales|Family=Fibrobacteraceae|Genus=Fibrobacter	3	19	6	54	7	19	0	12	0	0	0	0	137	24	2	4
+SILVA138.2|Kingdom=Bacteria|Phylum=Fusobacteriota|Class=Fusobacteriia|Order=Fusobacteriales|Family=Fusobacteriaceae|Genus=Cetobacterium	0	0	0	0	0	0	0	0	0	0	0	0	14	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Fusobacteriota|Class=Fusobacteriia|Order=Fusobacteriales|Family=Fusobacteriaceae|Genus=Fusobacterium	0	0	0	0	0	0	0	0	0	0	0	0	114	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Patescibacteria|Class=Saccharimonadia|Order=Saccharimonadales|Family=Saccharimonadaceae|Genus=Candidatus Saccharimonas	11	8	10	10	3	16	14	10	0	16	6	175	5	25	0	6
+SILVA138.2|Kingdom=Bacteria|Phylum=Planctomycetota|Class=Planctomycetes|Order=Pirellulales|Family=Pirellulaceae|Genus=p-1088-a5 gut group	0	3	9	22	0	0	0	5	0	2	20	170	4	29	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Burkholderiales|Family=Alcaligenaceae|Genus=Achromobacter	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Burkholderiales|Family=Burkholderiaceae|Genus=Hydromonas	55	0	0	45	219	0	267	0	0	0	66	0	0	0	4	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Burkholderiales|Family=Comamonadaceae|Genus=Sphaerotilus	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Burkholderiales|Family=Neisseriaceae|Genus=Neisseria	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Burkholderiales|Family=Nitrosomonadaceae|Genus=Nitrosomonas	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Burkholderiales|Family=Oxalobacteraceae|Genus=Oxalobacter	21	0	53	0	8	0	15	0	0	33	5	5	0	0	0	10
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Burkholderiales|Family=Sutterellaceae|Genus=Parasutterella	7	34	0	3	3	6	0	26	7	5	4	7	9	0	6	3
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Burkholderiales|Family=Sutterellaceae|Genus=Sutterella	23	34	146	47	41	27	77	17	0	99	45	24	39	0	20	56
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Enterobacteriaceae|Genus=Citrobacter	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Enterobacteriaceae|Genus=Escherichia-Shigella	13	60	9131	19	202	151	9	6	5	0	47	49	216	34	50	80
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Enterobacteriaceae|Genus=Klebsiella	0	61	0	0	0	0	0	0	0	0	0	0	0	6	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Hafniaceae|Genus=Edwardsiella	0	0	0	0	0	0	24	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Morganellaceae|Genus=Morganella	0	0	0	0	0	0	0	0	0	0	8	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Pasteurellaceae|Genus=Actinobacillus	0	0	0	0	0	0	0	0	0	0	0	54	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Pasteurellaceae|Genus=Glaesserella	45	52	65	26	0	0	0	0	6	32	0	330	0	49	24	5
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Pasteurellaceae|Genus=Haemophilus	0	0	0	0	10	0	4	0	0	0	9	27	23	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Succinivibrionaceae|Genus=Ruminobacter	0	0	2	0	0	0	0	0	0	0	0	0	8	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Succinivibrionaceae|Genus=Succinivibrio	0	23	23	15	61	42	9	150	40	5	28	24	46	64	0	46
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Pseudomonadales|Family=Moraxellaceae|Genus=Acinetobacter	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Pseudomonadales|Family=Pseudomonadaceae|Genus=Pseudomonas	0	0	0	0	0	0	0	2	0	0	0	0	4	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Spirochaetota|Class=Spirochaetia|Order=Spirochaetales|Family=Spirochaetaceae|Genus=Gracilinema	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Spirochaetota|Class=Spirochaetia|Order=Spirochaetales|Family=Spirochaetaceae|Genus=Rectinema	0	0	0	0	0	2	168	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Spirochaetota|Class=Spirochaetia|Order=Spirochaetales|Family=Spirochaetaceae|Genus=Sphaerochaeta	74	41	157	232	381	40	76	192	224	75	78	126	264	272	93	33
+SILVA138.2|Kingdom=Bacteria|Phylum=Spirochaetota|Class=Spirochaetia|Order=Spirochaetales|Family=Spirochaetaceae|Genus=Treponema	416	1437	572	3103	256	77	85	3999	831	4686	155	918	3119	6052	75	83
+SILVA138.2|Kingdom=Bacteria|Phylum=Synergistota|Class=Synergistia|Order=Synergistales|Family=Synergistaceae|Genus=Jonquetella	0	0	0	0	0	0	0	0	0	0	4	3	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Synergistota|Class=Synergistia|Order=Synergistales|Family=Synergistaceae|Genus=Lactivibrio	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Synergistota|Class=Synergistia|Order=Synergistales|Family=Synergistaceae|Genus=Pyramidobacter	0	0	0	0	0	0	0	0	0	0	0	0	0	5	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Synergistota|Class=Synergistia|Order=Synergistales|Family=Synergistaceae|Genus=Syner-01	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Thermodesulfobacteriota|Class=Desulfobulbia|Order=Desulfobulbales|Family=Desulfurivibrionaceae|Genus=Desulfurivibrio	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Thermodesulfobacteriota|Class=Desulfovibrionia|Order=Desulfovibrionales|Family=Desulfovibrionaceae|Genus=Bilophila	0	10	14	7	5	0	13	14	0	0	6	3	22	0	4	7
+SILVA138.2|Kingdom=Bacteria|Phylum=Thermodesulfobacteriota|Class=Desulfovibrionia|Order=Desulfovibrionales|Family=Desulfovibrionaceae|Genus=Desulfovibrio	103	615	3100	94	494	152	520	419	273	265	127	290	558	233	76	256
+SILVA138.2|Kingdom=Bacteria|Phylum=Thermodesulfobacteriota|Class=Desulfovibrionia|Order=Desulfovibrionales|Family=Desulfovibrionaceae|Genus=Fundidesulfovibrio	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Thermodesulfobacteriota|Class=Desulfovibrionia|Order=Desulfovibrionales|Family=Desulfovibrionaceae|Genus=Mailhella	9	27	6	21	36	17	0	77	12	15	15	33	14	4	11	20
+SILVA138.2|Kingdom=Bacteria|Phylum=Thermodesulfobacteriota|Class=Syntrophia|Order=Syntrophales|Family=Syntrophaceae|Genus=Syntrophus	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Verrucomicrobiota|Class=Lentisphaeria|Order=Oligosphaerales|Family=Oligosphaeraceae|Genus=horsej-a03	0	0	0	0	0	0	0	0	0	0	0	0	6	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Verrucomicrobiota|Class=Lentisphaeria|Order=Oligosphaerales|Family=Oligosphaeraceae|Genus=Z20	0	0	0	0	0	0	0	0	0	0	4	3	10	0	0	0
+SILVA138.2|Kingdom=Bacteria|Phylum=Verrucomicrobiota|Class=Verrucomicrobiia|Order=Verrucomicrobiales|Family=Akkermansiaceae|Genus=Akkermansia	0	0	0	0	0	0	0	0	0	0	14	0	36	0	0	3

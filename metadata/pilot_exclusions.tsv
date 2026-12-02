@@ -1,0 +1,2 @@
+sample_id	study_id	group	library_label_original	exclusion_stage	reason
+SRR29048627	PRJNA1110050	ETEC	BD+ETEC 5	data_availability_before_sequence_QC	ENA repeatedly returned an HTML directory index (802 bytes) instead of the declared R2 FASTQ (8001487 bytes); R1 alone was not substituted.

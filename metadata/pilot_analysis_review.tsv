@@ -1,0 +1,13 @@
+sample_id	study_id	experiment_id	independent_unit_id	group	primary_include	qc_pass	unit_mapping_basis	notes
+SRR29048629	PRJNA1110050			control	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048628	PRJNA1110050			control	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048617	PRJNA1110050			control	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048612	PRJNA1110050			control	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048611	PRJNA1110050			control	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048610	PRJNA1110050			control	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048609	PRJNA1110050			ETEC	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048608	PRJNA1110050			ETEC	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048607	PRJNA1110050			ETEC	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048606	PRJNA1110050			ETEC	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048627	PRJNA1110050			ETEC	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID
+SRR29048626	PRJNA1110050			ETEC	1	0		需依据原文与QC核实后填写；run ID不是已验证的原作者动物ID

@@ -1,0 +1,163 @@
+genus_id	omitted_study	k	effect_ln_ratio	ci_low	ci_high	same_direction_as_full	status
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Atopobiaceae|Genus=Tractidigestivibacter	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Atopobiaceae|Genus=Tractidigestivibacter	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Atopobiaceae|Genus=Tractidigestivibacter	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Coriobacteriaceae|Genus=Collinsella	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Coriobacteriaceae|Genus=Collinsella	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Coriobacteriaceae|Genus=Collinsella	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Eggerthellaceae|Genus=Adlercreutzia	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Eggerthellaceae|Genus=Adlercreutzia	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Actinomycetota|Class=Coriobacteriia|Order=Coriobacteriales|Family=Eggerthellaceae|Genus=Adlercreutzia	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Holdemanella	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Holdemanella	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Holdemanella	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Solobacterium	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Solobacterium	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Erysipelotrichales|Family=Erysipelotrichaceae|Genus=Solobacterium	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=HT002	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=HT002	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=HT002	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Lactobacillus	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Lactobacillus	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Lactobacillus	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Ligilactobacillus	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Ligilactobacillus	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Ligilactobacillus	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Limosilactobacillus	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Limosilactobacillus	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Lactobacillaceae|Genus=Limosilactobacillus	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Streptococcaceae|Genus=Streptococcus	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Streptococcaceae|Genus=Streptococcus	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Bacilli|Order=Lactobacillales|Family=Streptococcaceae|Genus=Streptococcus	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Christensenellales|Family=Christensenellaceae|Genus=Christensenellaceae R-7 group	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Christensenellales|Family=Christensenellaceae|Genus=Christensenellaceae R-7 group	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Christensenellales|Family=Christensenellaceae|Genus=Christensenellaceae R-7 group	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Clostridiales|Family=Clostridiaceae|Genus=Clostridium	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Clostridiales|Family=Clostridiaceae|Genus=Clostridium	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Clostridiales|Family=Clostridiaceae|Genus=Clostridium	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Ruminococcus] gauvreauii group	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Ruminococcus] gauvreauii group	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=[Ruminococcus] gauvreauii group	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Anaerobutyricum	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Anaerobutyricum	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Anaerobutyricum	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Blautia	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Blautia	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Blautia	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Coprococcus	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Coprococcus	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Coprococcus	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Dorea	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Dorea	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Dorea	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Frisingicoccus	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Frisingicoccus	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Frisingicoccus	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae NK4A136 group	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae NK4A136 group	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae NK4A136 group	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae UCG-010	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae UCG-010	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Lachnospiraceae UCG-010	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Marvinbryantia	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Marvinbryantia	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Marvinbryantia	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Mediterraneibacter	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Mediterraneibacter	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Mediterraneibacter	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Shuttleworthia	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Shuttleworthia	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Lachnospirales|Family=Lachnospiraceae|Genus=Shuttleworthia	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Monoglobales|Family=Monoglobaceae|Genus=Monoglobus	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Monoglobales|Family=Monoglobaceae|Genus=Monoglobus	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Monoglobales|Family=Monoglobaceae|Genus=Monoglobus	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Butyricicoccaceae|Genus=UCG-008	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Butyricicoccaceae|Genus=UCG-008	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Butyricicoccaceae|Genus=UCG-008	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Colidextribacter	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Colidextribacter	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Colidextribacter	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Intestinimonas	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Intestinimonas	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Intestinimonas	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=NK4A214 group	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=NK4A214 group	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=NK4A214 group	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillibacter	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillibacter	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillibacter	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillospira	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillospira	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=Oscillospira	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-002	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-002	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-002	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-005	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-005	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Oscillospiraceae|Genus=UCG-005	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=[Eubacterium] siraeum group	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=[Eubacterium] siraeum group	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=[Eubacterium] siraeum group	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Acutalibacter	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Acutalibacter	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Acutalibacter	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Candidatus Soleaferrea	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Candidatus Soleaferrea	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Candidatus Soleaferrea	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Faecalibacterium	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Faecalibacterium	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Faecalibacterium	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Fournierella	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Fournierella	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Fournierella	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Gemmiger	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Gemmiger	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Gemmiger	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Negativibacillus	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Negativibacillus	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Negativibacillus	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Ruminococcus	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Ruminococcus	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Oscillospirales|Family=Ruminococcaceae|Genus=Ruminococcus	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=Family XIII AD3011 group	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=Family XIII AD3011 group	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Clostridia|Order=Peptostreptococcales-Tissierellales|Family=Anaerovoracaceae|Genus=Family XIII AD3011 group	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Acidaminococcales|Family=Acidaminococcaceae|Genus=Phascolarctobacterium	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Acidaminococcales|Family=Acidaminococcaceae|Genus=Phascolarctobacterium	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacillota|Class=Negativicutes|Order=Acidaminococcales|Family=Acidaminococcaceae|Genus=Phascolarctobacterium	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Bacteroidaceae|Genus=Bacteroides	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Bacteroidaceae|Genus=Bacteroides	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Bacteroidaceae|Genus=Bacteroides	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Leyella	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Leyella	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Leyella	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae NK3B31 group	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae NK3B31 group	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae NK3B31 group	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-001	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-001	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-001	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-003	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-003	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Prevotellaceae UCG-003	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Segatella	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Segatella	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Segatella	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Xylanibacter	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Xylanibacter	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Prevotellaceae|Genus=Xylanibacter	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=dgA-11 gut group	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=dgA-11 gut group	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=dgA-11 gut group	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=Rikenellaceae RC9 gut group	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=Rikenellaceae RC9 gut group	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Rikenellaceae|Genus=Rikenellaceae RC9 gut group	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Tannerellaceae|Genus=Parabacteroides	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Tannerellaceae|Genus=Parabacteroides	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Bacteroidota|Class=Bacteroidia|Order=Bacteroidales|Family=Tannerellaceae|Genus=Parabacteroides	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Campylobacterota|Class=Campylobacteria|Order=Campylobacterales|Family=Helicobacteraceae|Genus=Helicobacter	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Campylobacterota|Class=Campylobacteria|Order=Campylobacterales|Family=Helicobacteraceae|Genus=Helicobacter	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Campylobacterota|Class=Campylobacteria|Order=Campylobacterales|Family=Helicobacteraceae|Genus=Helicobacter	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Enterobacteriaceae|Genus=Escherichia-Shigella	PRJEB36303	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Enterobacteriaceae|Genus=Escherichia-Shigella	PRJNA1110050	2	NA	NA	NA	NA	k_lt_3_no_meta
+SILVA138.2|Kingdom=Bacteria|Phylum=Pseudomonadota|Class=Gammaproteobacteria|Order=Enterobacterales|Family=Enterobacteriaceae|Genus=Escherichia-Shigella	PRJNA1185907	2	NA	NA	NA	NA	k_lt_3_no_meta

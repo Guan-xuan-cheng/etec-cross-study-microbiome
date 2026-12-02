@@ -1,0 +1,11 @@
+{
+  "decision_id": "D014",
+  "minimum_bacterial_depth": 5000,
+  "minimum_genus_assigned_depth": 1000,
+  "minimum_bacterial_fraction_of_nonchimeric": 0.5,
+  "zero_nonchimeric_allowed": false,
+  "treatment_effects_inspected_before_threshold_freeze": false,
+  "source_metrics_md5": "6872ca268ee124cc535115c45979c3ac",
+  "pre_qc_manifest_md5": "95855a375a14f8e6fd3f7f9c740a7126",
+  "timestamp_utc": "2026-12-01T20:58:24Z"
+}
